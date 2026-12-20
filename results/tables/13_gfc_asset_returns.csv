@@ -1,0 +1,38 @@
+,class,return_peak_to_trough,max_drawdown
+C,Equity,-0.9765,-0.9774
+BAC,Equity,-0.9213,-0.9343
+XLF,Equity ETF,-0.814,-0.818
+SBUX,Equity,-0.6898,-0.7322
+VNQ,Real Estate,-0.6896,-0.6997
+GS,Equity,-0.669,-0.7884
+JPM,Equity,-0.6484,-0.6772
+EFA,Equity ETF,-0.5979,-0.6104
+EEM,Equity ETF,-0.5851,-0.6643
+IWM,Equity ETF,-0.5805,-0.5839
+SPY,Equity ETF,-0.5477,-0.5519
+USO,Commodity,-0.5285,-0.8054
+QQQ,Equity ETF,-0.5135,-0.534
+AAPL,Equity,-0.505,-0.6087
+MSFT,Equity,-0.4777,-0.5794
+XLU,Equity ETF,-0.4184,-0.4648
+PG,Equity,-0.3527,-0.3901
+HYG,Bond,-0.3282,-0.342
+GBP,FX,-0.3223,-0.3462
+AUD,FX,-0.2896,-0.3817
+IBM,Equity,-0.2723,-0.4429
+DBC,Commodity,-0.2686,-0.603
+XOM,Equity,-0.2674,-0.3373
+JNJ,Equity,-0.2633,-0.344
+CAD,FX,-0.2401,-0.2923
+EUR,FX,-0.1015,-0.222
+LQD,Bond,-0.0718,-0.2154
+SLV,Commodity,-0.0317,-0.5708
+CHF,FX,0.0241,-0.1969
+TIP,Bond,0.0332,-0.1439
+WMT,Equity,0.0726,-0.262
+SHY,Bond,0.0861,-0.0223
+DXY,FX,0.1314,-0.1052
+JPY,FX,0.186,-0.1537
+IEF,Bond,0.1978,-0.0618
+GLD,Commodity,0.2487,-0.2941
+TLT,Bond,0.2492,-0.1705

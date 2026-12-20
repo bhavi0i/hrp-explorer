@@ -1,0 +1,7 @@
+,universe,strategy,CAGR,Volatility,Sharpe,Sortino,Max drawdown,Calmar,CVaR 95% (daily),Worst day,Turnover / yr,Avg max weight,Effective N
+0,With crypto,HRP,0.0221,0.049,0.4702,0.6395,-0.1999,0.1104,-0.0071,-0.0238,0.8757,0.2197,8.2616
+1,With crypto,Equal weight,0.1265,0.1271,1.0014,1.2141,-0.2458,0.5149,-0.0193,-0.0812,0.2952,0.0457,21.9074
+2,With crypto,Inverse variance,0.0267,0.0521,0.5317,0.6822,-0.1896,0.1408,-0.0077,-0.0287,0.3491,0.1973,8.8443
+3,Without crypto,HRP,0.0211,0.0493,0.4481,0.5991,-0.2027,0.104,-0.0072,-0.0252,0.7944,0.214,8.2991
+4,Without crypto,Equal weight,0.0899,0.1041,0.8792,1.0485,-0.2225,0.404,-0.0157,-0.0665,0.2128,0.05,20.0
+5,Without crypto,Inverse variance,0.0251,0.0519,0.5032,0.6459,-0.1902,0.1318,-0.0077,-0.0287,0.347,0.1979,8.7898

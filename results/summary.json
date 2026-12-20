@@ -1,0 +1,3547 @@
+{
+ "data": {
+  "n_assets": 43,
+  "first_date": "2005-01-03",
+  "last_date": "2026-12-04",
+  "n_days": 5516,
+  "bad_ticks_repaired": [
+   [
+    "2008-01-08",
+    "EUR"
+   ],
+   [
+    "2008-02-08",
+    "EUR"
+   ],
+   [
+    "2008-10-08",
+    "EUR"
+   ],
+   [
+    "2008-12-08",
+    "EUR"
+   ],
+   [
+    "2008-10-08",
+    "JPY"
+   ],
+   [
+    "2008-12-08",
+    "JPY"
+   ],
+   [
+    "2009-02-06",
+    "CHF"
+   ]
+  ],
+  "interpolated": {
+   "EUR": [
+    "2008-08-06",
+    "2008-08-07",
+    "2008-08-14",
+    "2008-08-15",
+    "2008-08-18",
+    "2008-08-19",
+    "2008-08-20",
+    "2008-08-21",
+    "2008-08-22",
+    "2008-08-25"
+   ],
+   "JPY": [
+    "2008-08-06",
+    "2008-08-07",
+    "2008-08-14",
+    "2008-08-15",
+    "2008-08-18",
+    "2008-08-19",
+    "2008-08-20",
+    "2008-08-21",
+    "2008-08-22",
+    "2008-08-25"
+   ]
+  }
+ },
+ "pilot_hrp_weights_2007_2016": {
+  "MSFT": 0.2394,
+  "IBM": 0.3831,
+  "SBUX": 0.1891,
+  "AAPL": 0.1885
+ },
+ "class_medians": {
+  "Bond": {
+   "ann_vol": 0.076,
+   "excess_kurtosis": 9.016,
+   "tail_ratio": 4.634
+  },
+  "Commodity": {
+   "ann_vol": 0.264,
+   "excess_kurtosis": 7.607,
+   "tail_ratio": 5.221
+  },
+  "Crypto": {
+   "ann_vol": 1.157,
+   "excess_kurtosis": 24.16,
+   "tail_ratio": 5.594
+  },
+  "Equity": {
+   "ann_vol": 0.292,
+   "excess_kurtosis": 12.234,
+   "tail_ratio": 5.81
+  },
+  "Equity ETF": {
+   "ann_vol": 0.218,
+   "excess_kurtosis": 14.426,
+   "tail_ratio": 6.112
+  },
+  "FX": {
+   "ann_vol": 0.093,
+   "excess_kurtosis": 6.858,
+   "tail_ratio": 4.567
+  },
+  "Real Estate": {
+   "ann_vol": 0.283,
+   "excess_kurtosis": 17.771,
+   "tail_ratio": 8.059
+  }
+ },
+ "tail_dependence": {
+  "TLT": {
+   "class": "Bond",
+   "corr_all": -0.296,
+   "corr_tail": -0.257,
+   "beta_tail": -0.273,
+   "mean_on_worst_1pct": 0.012,
+   "hit_rate_worst_1pct": 0.768,
+   "role": "safe haven"
+  },
+  "JPY": {
+   "class": "FX",
+   "corr_all": -0.161,
+   "corr_tail": -0.258,
+   "beta_tail": -0.142,
+   "mean_on_worst_1pct": 0.007,
+   "hit_rate_worst_1pct": 0.75,
+   "role": "safe haven"
+  },
+  "IEF": {
+   "class": "Bond",
+   "corr_all": -0.283,
+   "corr_tail": -0.238,
+   "beta_tail": -0.125,
+   "mean_on_worst_1pct": 0.006,
+   "hit_rate_worst_1pct": 0.768,
+   "role": "safe haven"
+  },
+  "DXY": {
+   "class": "FX",
+   "corr_all": -0.178,
+   "corr_tail": -0.101,
+   "beta_tail": -0.07,
+   "mean_on_worst_1pct": 0.004,
+   "hit_rate_worst_1pct": 0.696,
+   "role": "safe haven"
+  },
+  "TIP": {
+   "class": "Bond",
+   "corr_all": -0.099,
+   "corr_tail": 0.063,
+   "beta_tail": -0.024,
+   "mean_on_worst_1pct": 0.001,
+   "hit_rate_worst_1pct": 0.518,
+   "role": "safe haven"
+  },
+  "CHF": {
+   "class": "FX",
+   "corr_all": 0.007,
+   "corr_tail": 0.038,
+   "beta_tail": 0.002,
+   "mean_on_worst_1pct": -0.0,
+   "hit_rate_worst_1pct": 0.393,
+   "role": "diversifier"
+  },
+  "GLD": {
+   "class": "Commodity",
+   "corr_all": 0.074,
+   "corr_tail": -0.026,
+   "beta_tail": 0.033,
+   "mean_on_worst_1pct": 0.002,
+   "hit_rate_worst_1pct": 0.518,
+   "role": "diversifier"
+  },
+  "EUR": {
+   "class": "FX",
+   "corr_all": 0.125,
+   "corr_tail": 0.125,
+   "beta_tail": 0.076,
+   "mean_on_worst_1pct": -0.004,
+   "hit_rate_worst_1pct": 0.375,
+   "role": "diversifier"
+  },
+  "LQD": {
+   "class": "Bond",
+   "corr_all": 0.198,
+   "corr_tail": 0.328,
+   "beta_tail": 0.098,
+   "mean_on_worst_1pct": -0.007,
+   "hit_rate_worst_1pct": 0.357,
+   "role": "diversifier"
+  },
+  "GBP": {
+   "class": "FX",
+   "corr_all": 0.14,
+   "corr_tail": 0.238,
+   "beta_tail": 0.104,
+   "mean_on_worst_1pct": -0.007,
+   "hit_rate_worst_1pct": 0.321,
+   "role": "diversifier"
+  },
+  "CAD": {
+   "class": "FX",
+   "corr_all": 0.233,
+   "corr_tail": 0.282,
+   "beta_tail": 0.152,
+   "mean_on_worst_1pct": -0.009,
+   "hit_rate_worst_1pct": 0.286,
+   "role": "diversifier"
+  },
+  "AUD": {
+   "class": "FX",
+   "corr_all": 0.296,
+   "corr_tail": 0.311,
+   "beta_tail": 0.254,
+   "mean_on_worst_1pct": -0.015,
+   "hit_rate_worst_1pct": 0.231,
+   "role": "diversifier"
+  },
+  "HYG": {
+   "class": "Bond",
+   "corr_all": 0.679,
+   "corr_tail": 0.594,
+   "beta_tail": 0.419,
+   "mean_on_worst_1pct": -0.025,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "equity-like"
+  },
+  "SLV": {
+   "class": "Commodity",
+   "corr_all": 0.235,
+   "corr_tail": 0.184,
+   "beta_tail": 0.434,
+   "mean_on_worst_1pct": -0.016,
+   "hit_rate_worst_1pct": 0.346,
+   "role": "diversifier"
+  },
+  "WMT": {
+   "class": "Equity",
+   "corr_all": 0.466,
+   "corr_tail": 0.506,
+   "beta_tail": 0.496,
+   "mean_on_worst_1pct": -0.026,
+   "hit_rate_worst_1pct": 0.125,
+   "role": "equity-like"
+  },
+  "DBC": {
+   "class": "Commodity",
+   "corr_all": 0.379,
+   "corr_tail": 0.492,
+   "beta_tail": 0.498,
+   "mean_on_worst_1pct": -0.027,
+   "hit_rate_worst_1pct": 0.075,
+   "role": "equity-like"
+  },
+  "JNJ": {
+   "class": "Equity",
+   "corr_all": 0.541,
+   "corr_tail": 0.513,
+   "beta_tail": 0.528,
+   "mean_on_worst_1pct": -0.028,
+   "hit_rate_worst_1pct": 0.036,
+   "role": "equity-like"
+  },
+  "PG": {
+   "class": "Equity",
+   "corr_all": 0.543,
+   "corr_tail": 0.552,
+   "beta_tail": 0.542,
+   "mean_on_worst_1pct": -0.03,
+   "hit_rate_worst_1pct": 0.071,
+   "role": "equity-like"
+  },
+  "XLU": {
+   "class": "Equity ETF",
+   "corr_all": 0.636,
+   "corr_tail": 0.703,
+   "beta_tail": 0.658,
+   "mean_on_worst_1pct": -0.036,
+   "hit_rate_worst_1pct": 0.018,
+   "role": "equity-like"
+  },
+  "IBM": {
+   "class": "Equity",
+   "corr_all": 0.591,
+   "corr_tail": 0.66,
+   "beta_tail": 0.783,
+   "mean_on_worst_1pct": -0.041,
+   "hit_rate_worst_1pct": 0.018,
+   "role": "equity-like"
+  },
+  "USO": {
+   "class": "Commodity",
+   "corr_all": 0.32,
+   "corr_tail": 0.456,
+   "beta_tail": 0.923,
+   "mean_on_worst_1pct": -0.051,
+   "hit_rate_worst_1pct": 0.135,
+   "role": "equity-like"
+  },
+  "XOM": {
+   "class": "Equity",
+   "corr_all": 0.617,
+   "corr_tail": 0.669,
+   "beta_tail": 0.943,
+   "mean_on_worst_1pct": -0.048,
+   "hit_rate_worst_1pct": 0.018,
+   "role": "equity-like"
+  },
+  "MSFT": {
+   "class": "Equity",
+   "corr_all": 0.715,
+   "corr_tail": 0.685,
+   "beta_tail": 0.986,
+   "mean_on_worst_1pct": -0.048,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "equity-like"
+  },
+  "EFA": {
+   "class": "Equity ETF",
+   "corr_all": 0.881,
+   "corr_tail": 0.829,
+   "beta_tail": 0.992,
+   "mean_on_worst_1pct": -0.052,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "equity-like"
+  },
+  "QQQ": {
+   "class": "Equity ETF",
+   "corr_all": 0.919,
+   "corr_tail": 0.811,
+   "beta_tail": 1.0,
+   "mean_on_worst_1pct": -0.048,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "equity-like"
+  },
+  "AAPL": {
+   "class": "Equity",
+   "corr_all": 0.631,
+   "corr_tail": 0.487,
+   "beta_tail": 1.01,
+   "mean_on_worst_1pct": -0.048,
+   "hit_rate_worst_1pct": 0.036,
+   "role": "amplifier"
+  },
+  "SBUX": {
+   "class": "Equity",
+   "corr_all": 0.626,
+   "corr_tail": 0.665,
+   "beta_tail": 1.049,
+   "mean_on_worst_1pct": -0.053,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "amplifier"
+  },
+  "IWM": {
+   "class": "Equity ETF",
+   "corr_all": 0.892,
+   "corr_tail": 0.847,
+   "beta_tail": 1.113,
+   "mean_on_worst_1pct": -0.057,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "amplifier"
+  },
+  "EEM": {
+   "class": "Equity ETF",
+   "corr_all": 0.818,
+   "corr_tail": 0.739,
+   "beta_tail": 1.174,
+   "mean_on_worst_1pct": -0.062,
+   "hit_rate_worst_1pct": 0.036,
+   "role": "amplifier"
+  },
+  "VNQ": {
+   "class": "Real Estate",
+   "corr_all": 0.739,
+   "corr_tail": 0.668,
+   "beta_tail": 1.182,
+   "mean_on_worst_1pct": -0.065,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "amplifier"
+  },
+  "BTC": {
+   "class": "Crypto",
+   "corr_all": 0.231,
+   "corr_tail": 0.346,
+   "beta_tail": 1.185,
+   "mean_on_worst_1pct": -0.058,
+   "hit_rate_worst_1pct": 0.323,
+   "role": "amplifier"
+  },
+  "XLF": {
+   "class": "Equity ETF",
+   "corr_all": 0.833,
+   "corr_tail": 0.751,
+   "beta_tail": 1.328,
+   "mean_on_worst_1pct": -0.07,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "amplifier"
+  },
+  "GS": {
+   "class": "Equity",
+   "corr_all": 0.73,
+   "corr_tail": 0.667,
+   "beta_tail": 1.337,
+   "mean_on_worst_1pct": -0.073,
+   "hit_rate_worst_1pct": 0.0,
+   "role": "amplifier"
+  },
+  "JPM": {
+   "class": "Equity",
+   "corr_all": 0.711,
+   "corr_tail": 0.608,
+   "beta_tail": 1.353,
+   "mean_on_worst_1pct": -0.071,
+   "hit_rate_worst_1pct": 0.018,
+   "role": "amplifier"
+  },
+  "XRP": {
+   "class": "Crypto",
+   "corr_all": 0.212,
+   "corr_tail": 0.32,
+   "beta_tail": 1.431,
+   "mean_on_worst_1pct": -0.066,
+   "hit_rate_worst_1pct": 0.217,
+   "role": "amplifier"
+  },
+  "DOGE": {
+   "class": "Crypto",
+   "corr_all": 0.149,
+   "corr_tail": 0.228,
+   "beta_tail": 1.54,
+   "mean_on_worst_1pct": -0.063,
+   "hit_rate_worst_1pct": 0.13,
+   "role": "amplifier"
+  },
+  "BAC": {
+   "class": "Equity",
+   "corr_all": 0.663,
+   "corr_tail": 0.573,
+   "beta_tail": 1.698,
+   "mean_on_worst_1pct": -0.092,
+   "hit_rate_worst_1pct": 0.018,
+   "role": "amplifier"
+  },
+  "ADA": {
+   "class": "Crypto",
+   "corr_all": 0.226,
+   "corr_tail": 0.39,
+   "beta_tail": 1.738,
+   "mean_on_worst_1pct": -0.083,
+   "hit_rate_worst_1pct": 0.261,
+   "role": "amplifier"
+  },
+  "ETH": {
+   "class": "Crypto",
+   "corr_all": 0.313,
+   "corr_tail": 0.377,
+   "beta_tail": 1.741,
+   "mean_on_worst_1pct": -0.085,
+   "hit_rate_worst_1pct": 0.217,
+   "role": "amplifier"
+  },
+  "C": {
+   "class": "Equity",
+   "corr_all": 0.652,
+   "corr_tail": 0.582,
+   "beta_tail": 1.779,
+   "mean_on_worst_1pct": -0.094,
+   "hit_rate_worst_1pct": 0.036,
+   "role": "amplifier"
+  },
+  "SOL": {
+   "class": "Crypto",
+   "corr_all": 0.286,
+   "corr_tail": 0.128,
+   "beta_tail": 2.402,
+   "mean_on_worst_1pct": -0.088,
+   "hit_rate_worst_1pct": 0.118,
+   "role": "amplifier"
+  }
+ },
+ "yearly_corr_spy": {
+  "TLT": {
+   "2005": 0.01,
+   "2006": 0.05,
+   "2007": -0.39,
+   "2008": -0.48,
+   "2009": -0.32,
+   "2010": -0.55,
+   "2011": -0.71,
+   "2012": -0.65,
+   "2013": -0.21,
+   "2014": -0.46,
+   "2015": -0.37,
+   "2016": -0.37,
+   "2017": -0.33,
+   "2018": -0.28,
+   "2019": -0.46,
+   "2020": -0.48,
+   "2021": -0.14,
+   "2022": 0.08,
+   "2023": 0.13,
+   "2024": 0.06,
+   "2025": 0.1,
+   "2026": 0.15
+  },
+  "GLD": {
+   "2005": -0.0,
+   "2006": 0.16,
+   "2007": 0.36,
+   "2008": -0.0,
+   "2009": 0.04,
+   "2010": 0.2,
+   "2011": -0.03,
+   "2012": 0.25,
+   "2013": 0.17,
+   "2014": -0.16,
+   "2015": -0.04,
+   "2016": -0.35,
+   "2017": -0.25,
+   "2018": -0.03,
+   "2019": -0.27,
+   "2020": 0.16,
+   "2021": 0.17,
+   "2022": 0.19,
+   "2023": 0.0,
+   "2024": 0.27,
+   "2025": 0.03,
+   "2026": 0.4
+  },
+  "JPY": {
+   "2005": 0.05,
+   "2006": 0.18,
+   "2007": -0.62,
+   "2008": -0.57,
+   "2009": -0.3,
+   "2010": -0.39,
+   "2011": 0.03,
+   "2012": 0.04,
+   "2013": 0.12,
+   "2014": -0.07,
+   "2015": -0.02,
+   "2016": -0.0,
+   "2017": -0.05,
+   "2018": 0.01,
+   "2019": -0.04,
+   "2020": 0.1,
+   "2021": -0.07,
+   "2022": -0.03,
+   "2023": 0.12,
+   "2024": -0.06,
+   "2025": 0.03,
+   "2026": -0.0
+  },
+  "BTC": {
+   "2015": 0.06,
+   "2016": -0.05,
+   "2017": 0.07,
+   "2018": 0.07,
+   "2019": -0.12,
+   "2020": 0.43,
+   "2021": 0.26,
+   "2022": 0.56,
+   "2023": 0.15,
+   "2024": 0.36,
+   "2025": 0.42,
+   "2026": 0.48
+  },
+  "AUD": {
+   "2006": 0.23,
+   "2007": 0.55,
+   "2008": 0.71,
+   "2009": 0.74,
+   "2010": 0.6,
+   "2011": -0.08,
+   "2012": 0.03,
+   "2013": -0.04,
+   "2014": 0.0,
+   "2015": 0.05,
+   "2016": 0.05,
+   "2017": -0.05,
+   "2018": 0.19,
+   "2019": 0.19,
+   "2020": 0.08,
+   "2021": -0.1,
+   "2022": -0.08,
+   "2023": 0.05,
+   "2024": 0.09,
+   "2025": -0.08,
+   "2026": -0.03
+  }
+ },
+ "rolling_corr_pairs": {
+  "SPY-TLT": {
+   "mean": -0.252,
+   "min": -0.798,
+   "max": 0.454,
+   "last": 0.028
+  },
+  "SPY-GLD": {
+   "mean": 0.066,
+   "min": -0.53,
+   "max": 0.568,
+   "last": 0.467
+  },
+  "SPY-JPY": {
+   "mean": -0.071,
+   "min": -0.776,
+   "max": 0.293,
+   "last": 0.01
+  },
+  "SPY-AUD": {
+   "mean": 0.134,
+   "min": -0.279,
+   "max": 0.846,
+   "last": -0.041
+  },
+  "SPY-BTC": {
+   "mean": 0.213,
+   "min": -0.297,
+   "max": 0.618,
+   "last": 0.47
+  },
+  "BTC-GLD": {
+   "mean": 0.099,
+   "min": -0.201,
+   "max": 0.567,
+   "last": 0.383
+  },
+  "SPY-USO": {
+   "mean": 0.288,
+   "min": -0.523,
+   "max": 0.759,
+   "last": -0.361
+  },
+  "GLD-DXY": {
+   "mean": -0.449,
+   "min": -0.755,
+   "max": 0.117,
+   "last": -0.38
+  }
+ },
+ "best_complements": {
+  "SPY": {
+   "IEF": {
+    "class": "Bond",
+    "mean_rolling_corr": -0.258,
+    "sd_rolling_corr": 0.296,
+    "share_negative": 0.791
+   },
+   "TLT": {
+    "class": "Bond",
+    "mean_rolling_corr": -0.252,
+    "sd_rolling_corr": 0.286,
+    "share_negative": 0.778
+   },
+   "DXY": {
+    "class": "FX",
+    "mean_rolling_corr": -0.149,
+    "sd_rolling_corr": 0.257,
+    "share_negative": 0.697
+   },
+   "TIP": {
+    "class": "Bond",
+    "mean_rolling_corr": -0.089,
+    "sd_rolling_corr": 0.24,
+    "share_negative": 0.65
+   },
+   "JPY": {
+    "class": "FX",
+    "mean_rolling_corr": -0.071,
+    "sd_rolling_corr": 0.223,
+    "share_negative": 0.512
+   },
+   "CHF": {
+    "class": "FX",
+    "mean_rolling_corr": 0.003,
+    "sd_rolling_corr": 0.148,
+    "share_negative": 0.463
+   }
+  },
+  "BTC": {
+   "DXY": {
+    "class": "FX",
+    "mean_rolling_corr": -0.087,
+    "sd_rolling_corr": 0.14,
+    "share_negative": 0.681
+   },
+   "AUD": {
+    "class": "FX",
+    "mean_rolling_corr": -0.04,
+    "sd_rolling_corr": 0.083,
+    "share_negative": 0.66
+   },
+   "CAD": {
+    "class": "FX",
+    "mean_rolling_corr": -0.012,
+    "sd_rolling_corr": 0.069,
+    "share_negative": 0.556
+   },
+   "GBP": {
+    "class": "FX",
+    "mean_rolling_corr": -0.023,
+    "sd_rolling_corr": 0.104,
+    "share_negative": 0.592
+   },
+   "JPY": {
+    "class": "FX",
+    "mean_rolling_corr": -0.013,
+    "sd_rolling_corr": 0.107,
+    "share_negative": 0.524
+   },
+   "TLT": {
+    "class": "Bond",
+    "mean_rolling_corr": -0.007,
+    "sd_rolling_corr": 0.098,
+    "share_negative": 0.524
+   }
+  },
+  "GLD": {
+   "DXY": {
+    "class": "FX",
+    "mean_rolling_corr": -0.449,
+    "sd_rolling_corr": 0.16,
+    "share_negative": 0.99
+   },
+   "BAC": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.061,
+    "sd_rolling_corr": 0.244,
+    "share_negative": 0.563
+   },
+   "JPM": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.051,
+    "sd_rolling_corr": 0.231,
+    "share_negative": 0.547
+   },
+   "SBUX": {
+    "class": "Equity",
+    "mean_rolling_corr": 0.0,
+    "sd_rolling_corr": 0.149,
+    "share_negative": 0.491
+   },
+   "C": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.036,
+    "sd_rolling_corr": 0.226,
+    "share_negative": 0.496
+   },
+   "WMT": {
+    "class": "Equity",
+    "mean_rolling_corr": 0.005,
+    "sd_rolling_corr": 0.147,
+    "share_negative": 0.486
+   }
+  },
+  "TLT": {
+   "JPM": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.319,
+    "sd_rolling_corr": 0.24,
+    "share_negative": 0.86
+   },
+   "BAC": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.308,
+    "sd_rolling_corr": 0.27,
+    "share_negative": 0.838
+   },
+   "XOM": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.272,
+    "sd_rolling_corr": 0.199,
+    "share_negative": 0.916
+   },
+   "XLF": {
+    "class": "Equity ETF",
+    "mean_rolling_corr": -0.312,
+    "sd_rolling_corr": 0.286,
+    "share_negative": 0.811
+   },
+   "C": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.289,
+    "sd_rolling_corr": 0.259,
+    "share_negative": 0.833
+   },
+   "GS": {
+    "class": "Equity",
+    "mean_rolling_corr": -0.271,
+    "sd_rolling_corr": 0.25,
+    "share_negative": 0.827
+   }
+  }
+ },
+ "gfc": {
+  "static_outliers_2008": 898,
+  "static_outliers_share_2008_2009": 0.462,
+  "ewma_outliers_2008": 145,
+  "ewma_outliers_share_2008_2009": 0.079,
+  "static_outliers_by_year": {
+   "2005": 22,
+   "2006": 28,
+   "2007": 59,
+   "2008": 898,
+   "2009": 462,
+   "2010": 69,
+   "2011": 193,
+   "2012": 26,
+   "2013": 36,
+   "2014": 10,
+   "2015": 53,
+   "2016": 59,
+   "2017": 13,
+   "2018": 44,
+   "2019": 21,
+   "2020": 441,
+   "2021": 21,
+   "2022": 169,
+   "2023": 61,
+   "2024": 37,
+   "2025": 105,
+   "2026": 118
+  },
+  "ewma_outliers_by_year": {
+   "2005": 50,
+   "2006": 91,
+   "2007": 135,
+   "2008": 145,
+   "2009": 55,
+   "2010": 102,
+   "2011": 124,
+   "2012": 95,
+   "2013": 121,
+   "2014": 126,
+   "2015": 113,
+   "2016": 127,
+   "2017": 134,
+   "2018": 158,
+   "2019": 112,
+   "2020": 184,
+   "2021": 98,
+   "2022": 107,
+   "2023": 83,
+   "2024": 125,
+   "2025": 141,
+   "2026": 118
+  },
+  "top_static_days": [
+   {
+    "date": "2008-12-01",
+    "n": 28,
+    "SPY": -0.0886,
+    "VIX": 68.5,
+    "event": ""
+   },
+   {
+    "date": "2008-10-13",
+    "n": 28,
+    "SPY": 0.1452,
+    "VIX": 55.0,
+    "event": "Coordinated bank recapitalisation (S&P +11.6%)"
+   },
+   {
+    "date": "2008-11-20",
+    "n": 26,
+    "SPY": -0.0742,
+    "VIX": 80.9,
+    "event": "S&P closes at 2008 low"
+   },
+   {
+    "date": "2008-09-29",
+    "n": 26,
+    "SPY": -0.0784,
+    "VIX": 46.7,
+    "event": "House rejects TARP (S&P -8.8%)"
+   },
+   {
+    "date": "2008-10-28",
+    "n": 24,
+    "SPY": 0.1169,
+    "VIX": 67.0,
+    "event": "Fed rate-cut hopes (S&P +10.8%)"
+   },
+   {
+    "date": "2008-10-15",
+    "n": 24,
+    "SPY": -0.0984,
+    "VIX": 69.2,
+    "event": "Worst day since 1987 after retail-sales data"
+   },
+   {
+    "date": "2008-12-16",
+    "n": 23,
+    "SPY": 0.0471,
+    "VIX": 52.4,
+    "event": "Fed cuts to 0-0.25% (ZIRP)"
+   },
+   {
+    "date": "2008-11-24",
+    "n": 23,
+    "SPY": 0.0693,
+    "VIX": 64.7,
+    "event": "Citigroup rescue package"
+   },
+   {
+    "date": "2008-09-30",
+    "n": 23,
+    "SPY": 0.0414,
+    "VIX": 39.4,
+    "event": ""
+   },
+   {
+    "date": "2008-11-13",
+    "n": 20,
+    "SPY": 0.0623,
+    "VIX": 59.8,
+    "event": ""
+   }
+  ],
+  "top_ewma_days": [
+   {
+    "date": "2007-02-27",
+    "n": 24,
+    "SPY": -0.0391,
+    "VIX": 18.3,
+    "event": "Shanghai sell-off / subprime lender warnings",
+    "assets": "MSFT, IBM, SBUX, JPM, BAC, C, GS, XOM, JNJ, PG, WMT, SPY, QQQ, IWM, EFA, EEM, XLF, XLU, VNQ, IEF, SHY, TIP, GLD, JPY"
+   },
+   {
+    "date": "2008-09-29",
+    "n": 12,
+    "SPY": -0.0784,
+    "VIX": 46.7,
+    "event": "House rejects TARP (S&P -8.8%)",
+    "assets": "MSFT, AAPL, XOM, JNJ, SPY, QQQ, IWM, EFA, LQD, HYG, USO, DBC"
+   },
+   {
+    "date": "2008-09-15",
+    "n": 12,
+    "SPY": -0.0476,
+    "VIX": 31.7,
+    "event": "Lehman Brothers bankruptcy",
+    "assets": "BAC, C, GS, SPY, IWM, EEM, TLT, IEF, SHY, HYG, AUD, JPY"
+   },
+   {
+    "date": "2008-10-13",
+    "n": 11,
+    "SPY": 0.1452,
+    "VIX": 55.0,
+    "event": "Coordinated bank recapitalisation (S&P +11.6%)",
+    "assets": "MSFT, GS, XOM, JNJ, SPY, QQQ, EFA, EEM, XLU, HYG, AUD"
+   },
+   {
+    "date": "2007-07-26",
+    "n": 6,
+    "SPY": -0.0237,
+    "VIX": 20.7,
+    "event": "",
+    "assets": "XOM, EFA, EEM, HYG, AUD, JPY"
+   },
+   {
+    "date": "2009-03-18",
+    "n": 6,
+    "SPY": 0.0224,
+    "VIX": 40.1,
+    "event": "",
+    "assets": "IEF, SHY, TIP, EUR, CHF, DXY"
+   },
+   {
+    "date": "2007-06-07",
+    "n": 6,
+    "SPY": -0.018,
+    "VIX": 17.1,
+    "event": "",
+    "assets": "SPY, XLU, TLT, IEF, TIP, LQD"
+   },
+   {
+    "date": "2008-09-17",
+    "n": 6,
+    "SPY": -0.045,
+    "VIX": 36.2,
+    "event": "",
+    "assets": "AAPL, GS, QQQ, HYG, GLD, SLV"
+   },
+   {
+    "date": "2008-01-23",
+    "n": 5,
+    "SPY": 0.024,
+    "VIX": 29.0,
+    "event": "",
+    "assets": "AAPL, JPM, BAC, XLF, VNQ"
+   },
+   {
+    "date": "2009-01-20",
+    "n": 5,
+    "SPY": -0.0528,
+    "VIX": 56.7,
+    "event": "Bank stocks collapse on nationalisation fears",
+    "assets": "JPM, BAC, GS, XLF, GBP"
+   }
+  ],
+  "static_2008_flags_still_flagged_after_ewma": 0.135,
+  "ewma_flags_before_lehman_top_assets": {
+   "WMT": 9,
+   "JPY": 9,
+   "JPM": 9,
+   "HYG": 9,
+   "XLF": 9,
+   "AUD": 8,
+   "IBM": 8,
+   "PG": 8
+  },
+  "normal_vs_t": {
+   "SPY": {
+    "t_dof": 2.4697,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0189,
+    "p_empirical": 0.0165,
+    "empirical / normal": 6.1117
+   },
+   "XLF": {
+    "t_dof": 2.2027,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0184,
+    "p_empirical": 0.019,
+    "empirical / normal": 7.052
+   },
+   "C": {
+    "t_dof": 2.0307,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0173,
+    "p_empirical": 0.0163,
+    "empirical / normal": 6.0446
+   },
+   "BAC": {
+    "t_dof": 2.0627,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0177,
+    "p_empirical": 0.0167,
+    "empirical / normal": 6.1789
+   },
+   "JPM": {
+    "t_dof": 2.2795,
+    "p_normal": 0.0027,
+    "p_student_t": 0.018,
+    "p_empirical": 0.0183,
+    "empirical / normal": 6.7834
+   },
+   "TLT": {
+    "t_dof": 5.9329,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0103,
+    "p_empirical": 0.0091,
+    "empirical / normal": 3.3581
+   },
+   "GLD": {
+    "t_dof": 3.5138,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0157,
+    "p_empirical": 0.0141,
+    "empirical / normal": 5.2386
+   },
+   "JPY": {
+    "t_dof": 3.8062,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0143,
+    "p_empirical": 0.0149,
+    "empirical / normal": 5.5073
+   },
+   "AUD": {
+    "t_dof": 2.0795,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0353,
+    "p_empirical": 0.0112,
+    "empirical / normal": 4.1545
+   },
+   "USO": {
+    "t_dof": 3.9433,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0135,
+    "p_empirical": 0.014,
+    "empirical / normal": 5.2038
+   },
+   "BTC": {
+    "t_dof": 2.3239,
+    "p_normal": 0.0027,
+    "p_student_t": 0.0226,
+    "p_empirical": 0.0179,
+    "empirical / normal": 6.6315
+   }
+  },
+  "gfc_returns": {
+   "C": -0.976,
+   "BAC": -0.921,
+   "XLF": -0.814,
+   "SBUX": -0.69,
+   "VNQ": -0.69,
+   "GS": -0.669,
+   "JPM": -0.648,
+   "EFA": -0.598,
+   "EEM": -0.585,
+   "IWM": -0.58,
+   "SPY": -0.548,
+   "USO": -0.528,
+   "QQQ": -0.513,
+   "AAPL": -0.505,
+   "MSFT": -0.478,
+   "XLU": -0.418,
+   "PG": -0.353,
+   "HYG": -0.328,
+   "GBP": -0.322,
+   "AUD": -0.29,
+   "IBM": -0.272,
+   "DBC": -0.269,
+   "XOM": -0.267,
+   "JNJ": -0.263,
+   "CAD": -0.24,
+   "EUR": -0.102,
+   "LQD": -0.072,
+   "SLV": -0.032,
+   "CHF": 0.024,
+   "TIP": 0.033,
+   "WMT": 0.073,
+   "SHY": 0.086,
+   "DXY": 0.131,
+   "JPY": 0.186,
+   "IEF": 0.198,
+   "GLD": 0.249,
+   "TLT": 0.249
+  },
+  "avg_corr_equities": {
+   "pre": 0.41,
+   "crisis": 0.561,
+   "acute": 0.655,
+   "post": 0.55
+  },
+  "absorption_multi": {
+   "pre": 0.313,
+   "crisis": 0.427,
+   "acute": 0.48,
+   "post": 0.445
+  },
+  "absorption_peak": {
+   "date": "2010-07-22",
+   "value": 0.57
+  },
+  "class_corr_regimes": {
+   "Pre-crisis (Oct 2006 - Oct 2007)": {
+    "equity-equity": 0.387,
+    "equity-bond": -0.144,
+    "equity-commodity": 0.122,
+    "equity-FX": -0.035,
+    "bond-commodity": -0.001
+   },
+   "Crisis (Oct 2007 - Mar 2009)": {
+    "equity-equity": 0.548,
+    "equity-bond": -0.213,
+    "equity-commodity": 0.105,
+    "equity-FX": 0.052,
+    "bond-commodity": -0.046
+   },
+   "Recovery (Mar 2009 - Dec 2010)": {
+    "equity-equity": 0.448,
+    "equity-bond": -0.13,
+    "equity-commodity": 0.223,
+    "equity-FX": 0.143,
+    "bond-commodity": 0.029
+   }
+  },
+  "fx_corr_with_SPY_crisis": {
+   "EUR": 0.323,
+   "AUD": 0.717,
+   "JPY": -0.553,
+   "CHF": -0.022,
+   "GBP": 0.397,
+   "CAD": 0.582
+  },
+  "hrp_2008_weights_by_class_estimator": {
+   "sample": {
+    "Bond": 0.565,
+    "Commodity": 0.063,
+    "Equity": 0.06,
+    "Equity ETF": 0.019,
+    "FX": 0.292,
+    "Real Estate": 0.001
+   },
+   "winsorized": {
+    "Bond": 0.563,
+    "Commodity": 0.062,
+    "Equity": 0.054,
+    "Equity ETF": 0.028,
+    "FX": 0.29,
+    "Real Estate": 0.002
+   },
+   "ledoit_wolf": {
+    "Bond": 0.498,
+    "Commodity": 0.033,
+    "Equity": 0.065,
+    "Equity ETF": 0.011,
+    "FX": 0.391,
+    "Real Estate": 0.001
+   }
+  },
+  "hrp_2008_weight_l1_diff_winsor_vs_sample": 0.053
+ },
+ "backtests": {
+  "Pilot (4 stocks)": {
+   "period": "2006-02-01 to 2026-12-04",
+   "metrics": {
+    "HRP": {
+     "CAGR": 0.1606,
+     "Volatility": 0.2105,
+     "Sharpe": 0.8133,
+     "Sortino": 1.0774,
+     "Max drawdown": -0.5298,
+     "Calmar": 0.3032,
+     "CVaR 95% (daily)": -0.0312,
+     "Worst day": -0.1318,
+     "Turnover / yr": 0.3732,
+     "Avg max weight": 0.3652,
+     "Effective N": 3.5931
+    },
+    "Equal weight": {
+     "CAGR": 0.1799,
+     "Volatility": 0.2193,
+     "Sharpe": 0.8641,
+     "Sortino": 1.1513,
+     "Max drawdown": -0.5441,
+     "Calmar": 0.3306,
+     "CVaR 95% (daily)": -0.0322,
+     "Worst day": -0.1312,
+     "Turnover / yr": 0.2459,
+     "Avg max weight": 0.25,
+     "Effective N": 4.0
+    },
+    "Inverse variance": {
+     "CAGR": 0.164,
+     "Volatility": 0.2108,
+     "Sharpe": 0.8261,
+     "Sortino": 1.0954,
+     "Max drawdown": -0.5258,
+     "Calmar": 0.3119,
+     "CVaR 95% (daily)": -0.0312,
+     "Worst day": -0.1325,
+     "Turnover / yr": 0.3511,
+     "Avg max weight": 0.3599,
+     "Effective N": 3.6075
+    },
+    "Min variance": {
+     "CAGR": 0.1387,
+     "Volatility": 0.2082,
+     "Sharpe": 0.7281,
+     "Sortino": 0.966,
+     "Max drawdown": -0.4901,
+     "Calmar": 0.283,
+     "CVaR 95% (daily)": -0.0309,
+     "Worst day": -0.1316,
+     "Turnover / yr": 0.6325,
+     "Avg max weight": 0.52,
+     "Effective N": 2.6577
+    },
+    "60/40": {
+     "CAGR": 0.0799,
+     "Volatility": 0.1083,
+     "Sharpe": 0.7642,
+     "Sortino": 0.9621,
+     "Max drawdown": -0.3258,
+     "Calmar": 0.2453,
+     "CVaR 95% (daily)": -0.0164,
+     "Worst day": -0.0552,
+     "Turnover / yr": 0.1099,
+     "Avg max weight": 0.6,
+     "Effective N": 1.9231
+    },
+    "SPY": {
+     "CAGR": 0.1073,
+     "Volatility": 0.1925,
+     "Sharpe": 0.6257,
+     "Sortino": 0.7655,
+     "Max drawdown": -0.5519,
+     "Calmar": 0.1944,
+     "CVaR 95% (daily)": -0.0295,
+     "Worst day": -0.1094,
+     "Turnover / yr": 0.0,
+     "Avg max weight": 1.0,
+     "Effective N": 1.0
+    },
+    "HRP (10% vol)": {
+     "CAGR": 0.0934,
+     "Volatility": 0.1134,
+     "Sharpe": 0.8445,
+     "Sortino": 1.1165,
+     "Max drawdown": -0.2203,
+     "Calmar": 0.4242,
+     "CVaR 95% (daily)": -0.0166,
+     "Worst day": -0.0784,
+     "Turnover / yr": 0.3732,
+     "Avg max weight": 0.3652,
+     "Effective N": 3.5931
+    },
+    "Equal weight (10% vol)": {
+     "CAGR": 0.0996,
+     "Volatility": 0.111,
+     "Sharpe": 0.9111,
+     "Sortino": 1.2099,
+     "Max drawdown": -0.2051,
+     "Calmar": 0.4857,
+     "CVaR 95% (daily)": -0.0162,
+     "Worst day": -0.0757,
+     "Turnover / yr": 0.2459,
+     "Avg max weight": 0.25,
+     "Effective N": 4.0
+    },
+    "Inverse variance (10% vol)": {
+     "CAGR": 0.0951,
+     "Volatility": 0.1132,
+     "Sharpe": 0.8594,
+     "Sortino": 1.1374,
+     "Max drawdown": -0.2188,
+     "Calmar": 0.4348,
+     "CVaR 95% (daily)": -0.0166,
+     "Worst day": -0.0781,
+     "Turnover / yr": 0.3511,
+     "Avg max weight": 0.3599,
+     "Effective N": 3.6075
+    },
+    "Min variance (10% vol)": {
+     "CAGR": 0.0871,
+     "Volatility": 0.1156,
+     "Sharpe": 0.7808,
+     "Sortino": 1.0305,
+     "Max drawdown": -0.2288,
+     "Calmar": 0.3808,
+     "CVaR 95% (daily)": -0.0169,
+     "Worst day": -0.0795,
+     "Turnover / yr": 0.6325,
+     "Avg max weight": 0.52,
+     "Effective N": 2.6577
+    }
+   }
+  },
+  "Equities only": {
+   "period": "2006-02-01 to 2026-12-04",
+   "metrics": {
+    "HRP": {
+     "CAGR": 0.1117,
+     "Volatility": 0.1628,
+     "Sharpe": 0.7317,
+     "Sortino": 0.9023,
+     "Max drawdown": -0.4307,
+     "Calmar": 0.2592,
+     "CVaR 95% (daily)": -0.0243,
+     "Worst day": -0.1018,
+     "Turnover / yr": 0.9065,
+     "Avg max weight": 0.1552,
+     "Effective N": 12.229
+    },
+    "Equal weight": {
+     "CAGR": 0.1157,
+     "Volatility": 0.2066,
+     "Sharpe": 0.6332,
+     "Sortino": 0.7789,
+     "Max drawdown": -0.5971,
+     "Calmar": 0.1937,
+     "CVaR 95% (daily)": -0.0313,
+     "Worst day": -0.1173,
+     "Turnover / yr": 0.2325,
+     "Avg max weight": 0.0556,
+     "Effective N": 18.0
+    },
+    "Inverse variance": {
+     "CAGR": 0.1063,
+     "Volatility": 0.1696,
+     "Sharpe": 0.6805,
+     "Sortino": 0.8408,
+     "Max drawdown": -0.4521,
+     "Calmar": 0.235,
+     "CVaR 95% (daily)": -0.0255,
+     "Worst day": -0.1101,
+     "Turnover / yr": 0.3364,
+     "Avg max weight": 0.1226,
+     "Effective N": 14.0337
+    },
+    "Min variance": {
+     "CAGR": 0.0936,
+     "Volatility": 0.1396,
+     "Sharpe": 0.7111,
+     "Sortino": 0.8965,
+     "Max drawdown": -0.3433,
+     "Calmar": 0.2727,
+     "CVaR 95% (daily)": -0.0203,
+     "Worst day": -0.1007,
+     "Turnover / yr": 0.9888,
+     "Avg max weight": 0.3486,
+     "Effective N": 4.571
+    },
+    "60/40": {
+     "CAGR": 0.0799,
+     "Volatility": 0.1083,
+     "Sharpe": 0.7642,
+     "Sortino": 0.9621,
+     "Max drawdown": -0.3258,
+     "Calmar": 0.2453,
+     "CVaR 95% (daily)": -0.0164,
+     "Worst day": -0.0552,
+     "Turnover / yr": 0.1099,
+     "Avg max weight": 0.6,
+     "Effective N": 1.9231
+    },
+    "SPY": {
+     "CAGR": 0.1073,
+     "Volatility": 0.1925,
+     "Sharpe": 0.6257,
+     "Sortino": 0.7655,
+     "Max drawdown": -0.5519,
+     "Calmar": 0.1944,
+     "CVaR 95% (daily)": -0.0295,
+     "Worst day": -0.1094,
+     "Turnover / yr": 0.0,
+     "Avg max weight": 1.0,
+     "Effective N": 1.0
+    },
+    "HRP (10% vol)": {
+     "CAGR": 0.0851,
+     "Volatility": 0.1197,
+     "Sharpe": 0.742,
+     "Sortino": 0.8954,
+     "Max drawdown": -0.2952,
+     "Calmar": 0.2882,
+     "CVaR 95% (daily)": -0.0179,
+     "Worst day": -0.089,
+     "Turnover / yr": 0.9065,
+     "Avg max weight": 0.1552,
+     "Effective N": 12.229
+    },
+    "Equal weight (10% vol)": {
+     "CAGR": 0.0772,
+     "Volatility": 0.1152,
+     "Sharpe": 0.7033,
+     "Sortino": 0.8619,
+     "Max drawdown": -0.2697,
+     "Calmar": 0.2864,
+     "CVaR 95% (daily)": -0.0174,
+     "Worst day": -0.0839,
+     "Turnover / yr": 0.2325,
+     "Avg max weight": 0.0556,
+     "Effective N": 18.0
+    },
+    "Inverse variance (10% vol)": {
+     "CAGR": 0.0769,
+     "Volatility": 0.1185,
+     "Sharpe": 0.6845,
+     "Sortino": 0.8235,
+     "Max drawdown": -0.284,
+     "Calmar": 0.2707,
+     "CVaR 95% (daily)": -0.018,
+     "Worst day": -0.089,
+     "Turnover / yr": 0.3364,
+     "Avg max weight": 0.1226,
+     "Effective N": 14.0337
+    },
+    "Min variance (10% vol)": {
+     "CAGR": 0.084,
+     "Volatility": 0.1273,
+     "Sharpe": 0.6973,
+     "Sortino": 0.8467,
+     "Max drawdown": -0.341,
+     "Calmar": 0.2463,
+     "CVaR 95% (daily)": -0.0186,
+     "Worst day": -0.1053,
+     "Turnover / yr": 0.9888,
+     "Avg max weight": 0.3486,
+     "Effective N": 4.571
+    }
+   }
+  },
+  "Multi-asset (2007+)": {
+   "period": "2006-02-01 to 2026-12-04",
+   "metrics": {
+    "HRP": {
+     "CAGR": 0.0295,
+     "Volatility": 0.047,
+     "Sharpe": 0.6427,
+     "Sortino": 0.8636,
+     "Max drawdown": -0.1653,
+     "Calmar": 0.1785,
+     "CVaR 95% (daily)": -0.0068,
+     "Worst day": -0.0213,
+     "Turnover / yr": 1.3057,
+     "Avg max weight": 0.2051,
+     "Effective N": 10.0346
+    },
+    "Equal weight": {
+     "CAGR": 0.0771,
+     "Volatility": 0.1117,
+     "Sharpe": 0.7208,
+     "Sortino": 0.8794,
+     "Max drawdown": -0.3661,
+     "Calmar": 0.2105,
+     "CVaR 95% (daily)": -0.017,
+     "Worst day": -0.0665,
+     "Turnover / yr": 0.218,
+     "Avg max weight": 0.0348,
+     "Effective N": 28.7619
+    },
+    "Inverse variance": {
+     "CAGR": 0.0315,
+     "Volatility": 0.0493,
+     "Sharpe": 0.6544,
+     "Sortino": 0.8692,
+     "Max drawdown": -0.172,
+     "Calmar": 0.1832,
+     "CVaR 95% (daily)": -0.0072,
+     "Worst day": -0.0252,
+     "Turnover / yr": 0.3197,
+     "Avg max weight": 0.1691,
+     "Effective N": 11.7059
+    },
+    "Min variance": {
+     "CAGR": 0.0198,
+     "Volatility": 0.0415,
+     "Sharpe": 0.4923,
+     "Sortino": 0.6606,
+     "Max drawdown": -0.1719,
+     "Calmar": 0.115,
+     "CVaR 95% (daily)": -0.0061,
+     "Worst day": -0.0247,
+     "Turnover / yr": 1.0966,
+     "Avg max weight": 0.3786,
+     "Effective N": 4.6997
+    },
+    "60/40": {
+     "CAGR": 0.0799,
+     "Volatility": 0.1083,
+     "Sharpe": 0.7642,
+     "Sortino": 0.9621,
+     "Max drawdown": -0.3258,
+     "Calmar": 0.2453,
+     "CVaR 95% (daily)": -0.0164,
+     "Worst day": -0.0552,
+     "Turnover / yr": 0.1099,
+     "Avg max weight": 0.6,
+     "Effective N": 1.9231
+    },
+    "SPY": {
+     "CAGR": 0.1073,
+     "Volatility": 0.1925,
+     "Sharpe": 0.6257,
+     "Sortino": 0.7655,
+     "Max drawdown": -0.5519,
+     "Calmar": 0.1944,
+     "CVaR 95% (daily)": -0.0295,
+     "Worst day": -0.1094,
+     "Turnover / yr": 0.0,
+     "Avg max weight": 1.0,
+     "Effective N": 1.0
+    },
+    "HRP (10% vol)": {
+     "CAGR": 0.032,
+     "Volatility": 0.1047,
+     "Sharpe": 0.3532,
+     "Sortino": 0.4532,
+     "Max drawdown": -0.324,
+     "Calmar": 0.0988,
+     "CVaR 95% (daily)": -0.0156,
+     "Worst day": -0.057,
+     "Turnover / yr": 1.3057,
+     "Avg max weight": 0.2051,
+     "Effective N": 10.0346
+    },
+    "Equal weight (10% vol)": {
+     "CAGR": 0.0667,
+     "Volatility": 0.1157,
+     "Sharpe": 0.6163,
+     "Sortino": 0.7289,
+     "Max drawdown": -0.3349,
+     "Calmar": 0.1992,
+     "CVaR 95% (daily)": -0.0175,
+     "Worst day": -0.0958,
+     "Turnover / yr": 0.218,
+     "Avg max weight": 0.0348,
+     "Effective N": 28.7619
+    },
+    "Inverse variance (10% vol)": {
+     "CAGR": 0.0326,
+     "Volatility": 0.1063,
+     "Sharpe": 0.3552,
+     "Sortino": 0.4487,
+     "Max drawdown": -0.34,
+     "Calmar": 0.0959,
+     "CVaR 95% (daily)": -0.0158,
+     "Worst day": -0.0642,
+     "Turnover / yr": 0.3197,
+     "Avg max weight": 0.1691,
+     "Effective N": 11.7059
+    },
+    "Min variance (10% vol)": {
+     "CAGR": 0.013,
+     "Volatility": 0.1024,
+     "Sharpe": 0.1776,
+     "Sortino": 0.2319,
+     "Max drawdown": -0.344,
+     "Calmar": 0.0378,
+     "CVaR 95% (daily)": -0.0151,
+     "Worst day": -0.0757,
+     "Turnover / yr": 1.0966,
+     "Avg max weight": 0.3786,
+     "Effective N": 4.6997
+    }
+   },
+   "avg_class_weights": {
+    "HRP": {
+     "Bond": 0.439,
+     "Commodity": 0.048,
+     "Equity": 0.105,
+     "Equity ETF": 0.036,
+     "FX": 0.363,
+     "Real Estate": 0.008
+    },
+    "Inverse variance": {
+     "Bond": 0.416,
+     "Commodity": 0.043,
+     "Equity": 0.104,
+     "Equity ETF": 0.062,
+     "FX": 0.364,
+     "Real Estate": 0.012
+    },
+    "Equal weight": {
+     "Bond": 0.139,
+     "Commodity": 0.132,
+     "Equity": 0.348,
+     "Equity ETF": 0.139,
+     "FX": 0.206,
+     "Real Estate": 0.035
+    },
+    "Min variance": {
+     "Bond": 0.512,
+     "Commodity": 0.021,
+     "Equity": 0.106,
+     "Equity ETF": 0.013,
+     "FX": 0.348,
+     "Real Estate": 0.001
+    }
+   },
+   "hrp_last_risk_contrib_by_class": {
+    "Bond": 0.35,
+    "Commodity": -0.007,
+    "Equity": 0.163,
+    "Equity ETF": 0.064,
+    "FX": 0.404,
+    "Real Estate": 0.026
+   },
+   "hrp_last_weights": {
+    "TIP": 0.1822,
+    "CAD": 0.148,
+    "IEF": 0.0966,
+    "GBP": 0.0832,
+    "LQD": 0.0828,
+    "JPY": 0.0759,
+    "EUR": 0.0577,
+    "AUD": 0.0395,
+    "CHF": 0.0347,
+    "TLT": 0.0274,
+    "DBC": 0.0214,
+    "WMT": 0.0174,
+    "AAPL": 0.0139,
+    "VNQ": 0.0131,
+    "SBUX": 0.0115,
+    "SPY": 0.0113,
+    "XLU": 0.011,
+    "PG": 0.0109,
+    "JNJ": 0.0102,
+    "MSFT": 0.0101,
+    "EFA": 0.0089,
+    "EEM": 0.0058,
+    "BAC": 0.0054,
+    "JPM": 0.0052,
+    "XOM": 0.0047,
+    "IBM": 0.004,
+    "USO": 0.0035,
+    "GLD": 0.0032,
+    "SLV": 0.0007
+   }
+  },
+  "Multi-asset + crypto (2017+)": {
+   "period": "2018-02-01 to 2026-12-04",
+   "metrics": {
+    "HRP": {
+     "CAGR": 0.0221,
+     "Volatility": 0.049,
+     "Sharpe": 0.4702,
+     "Sortino": 0.6395,
+     "Max drawdown": -0.1999,
+     "Calmar": 0.1104,
+     "CVaR 95% (daily)": -0.0071,
+     "Worst day": -0.0238,
+     "Turnover / yr": 0.8757,
+     "Avg max weight": 0.2197,
+     "Effective N": 8.2616
+    },
+    "Equal weight": {
+     "CAGR": 0.1265,
+     "Volatility": 0.1271,
+     "Sharpe": 1.0014,
+     "Sortino": 1.2141,
+     "Max drawdown": -0.2458,
+     "Calmar": 0.5149,
+     "CVaR 95% (daily)": -0.0193,
+     "Worst day": -0.0812,
+     "Turnover / yr": 0.2952,
+     "Avg max weight": 0.0457,
+     "Effective N": 21.9074
+    },
+    "Inverse variance": {
+     "CAGR": 0.0267,
+     "Volatility": 0.0521,
+     "Sharpe": 0.5317,
+     "Sortino": 0.6822,
+     "Max drawdown": -0.1896,
+     "Calmar": 0.1408,
+     "CVaR 95% (daily)": -0.0077,
+     "Worst day": -0.0287,
+     "Turnover / yr": 0.3491,
+     "Avg max weight": 0.1973,
+     "Effective N": 8.8443
+    },
+    "Min variance": {
+     "CAGR": 0.0125,
+     "Volatility": 0.0436,
+     "Sharpe": 0.3059,
+     "Sortino": 0.3979,
+     "Max drawdown": -0.2033,
+     "Calmar": 0.0613,
+     "CVaR 95% (daily)": -0.0065,
+     "Worst day": -0.0241,
+     "Turnover / yr": 0.8501,
+     "Avg max weight": 0.4161,
+     "Effective N": 3.8123
+    },
+    "60/40": {
+     "CAGR": 0.0843,
+     "Volatility": 0.1136,
+     "Sharpe": 0.769,
+     "Sortino": 0.9809,
+     "Max drawdown": -0.2128,
+     "Calmar": 0.396,
+     "CVaR 95% (daily)": -0.0171,
+     "Worst day": -0.0552,
+     "Turnover / yr": 0.1067,
+     "Avg max weight": 0.6,
+     "Effective N": 1.9231
+    },
+    "SPY": {
+     "CAGR": 0.1304,
+     "Volatility": 0.1915,
+     "Sharpe": 0.7365,
+     "Sortino": 0.9076,
+     "Max drawdown": -0.3372,
+     "Calmar": 0.3869,
+     "CVaR 95% (daily)": -0.0291,
+     "Worst day": -0.1094,
+     "Turnover / yr": 0.0,
+     "Avg max weight": 1.0,
+     "Effective N": 1.0
+    },
+    "HRP (10% vol)": {
+     "CAGR": 0.0071,
+     "Volatility": 0.1096,
+     "Sharpe": 0.1198,
+     "Sortino": 0.1504,
+     "Max drawdown": -0.3461,
+     "Calmar": 0.0206,
+     "CVaR 95% (daily)": -0.0161,
+     "Worst day": -0.0689,
+     "Turnover / yr": 0.8757,
+     "Avg max weight": 0.2197,
+     "Effective N": 8.2616
+    },
+    "Equal weight (10% vol)": {
+     "CAGR": 0.0763,
+     "Volatility": 0.1181,
+     "Sharpe": 0.6821,
+     "Sortino": 0.7565,
+     "Max drawdown": -0.2862,
+     "Calmar": 0.2665,
+     "CVaR 95% (daily)": -0.0179,
+     "Worst day": -0.0933,
+     "Turnover / yr": 0.2952,
+     "Avg max weight": 0.0457,
+     "Effective N": 21.9074
+    },
+    "Inverse variance (10% vol)": {
+     "CAGR": 0.0134,
+     "Volatility": 0.1168,
+     "Sharpe": 0.1727,
+     "Sortino": 0.1999,
+     "Max drawdown": -0.3348,
+     "Calmar": 0.04,
+     "CVaR 95% (daily)": -0.0173,
+     "Worst day": -0.0836,
+     "Turnover / yr": 0.3491,
+     "Avg max weight": 0.1973,
+     "Effective N": 8.8443
+    },
+    "Min variance (10% vol)": {
+     "CAGR": -0.0078,
+     "Volatility": 0.1038,
+     "Sharpe": -0.0232,
+     "Sortino": -0.0288,
+     "Max drawdown": -0.3828,
+     "Calmar": -0.0203,
+     "CVaR 95% (daily)": -0.0156,
+     "Worst day": -0.0698,
+     "Turnover / yr": 0.8501,
+     "Avg max weight": 0.4161,
+     "Effective N": 3.8123
+    }
+   },
+   "avg_class_weights": {
+    "HRP": {
+     "Bond": 0.402,
+     "Commodity": 0.054,
+     "Crypto": 0.004,
+     "Equity": 0.06,
+     "Equity ETF": 0.03,
+     "FX": 0.434,
+     "Real Estate": 0.015
+    },
+    "Inverse variance": {
+     "Bond": 0.453,
+     "Commodity": 0.043,
+     "Crypto": 0.003,
+     "Equity": 0.054,
+     "Equity ETF": 0.051,
+     "FX": 0.379,
+     "Real Estate": 0.017
+    },
+    "Equal weight": {
+     "Bond": 0.183,
+     "Commodity": 0.137,
+     "Crypto": 0.087,
+     "Equity": 0.228,
+     "Equity ETF": 0.137,
+     "FX": 0.183,
+     "Real Estate": 0.046
+    },
+    "Min variance": {
+     "Bond": 0.576,
+     "Commodity": 0.02,
+     "Crypto": 0.001,
+     "Equity": 0.052,
+     "Equity ETF": 0.008,
+     "FX": 0.344,
+     "Real Estate": 0.0
+    }
+   },
+   "hrp_last_risk_contrib_by_class": {
+    "Bond": 0.376,
+    "Commodity": 0.012,
+    "Crypto": 0.022,
+    "Equity": 0.06,
+    "Equity ETF": 0.09,
+    "FX": 0.387,
+    "Real Estate": 0.054
+   },
+   "hrp_last_weights": {
+    "HYG": 0.2736,
+    "CHF": 0.146,
+    "EUR": 0.1096,
+    "LQD": 0.1042,
+    "JPY": 0.1012,
+    "IEF": 0.0697,
+    "AUD": 0.0475,
+    "VNQ": 0.0298,
+    "SPY": 0.0225,
+    "TLT": 0.0197,
+    "JNJ": 0.0143,
+    "JPM": 0.013,
+    "AAPL": 0.0109,
+    "XOM": 0.0078,
+    "QQQ": 0.0076,
+    "MSFT": 0.0056,
+    "GLD": 0.0052,
+    "EEM": 0.004,
+    "BTC": 0.0029,
+    "USO": 0.0022,
+    "ETH": 0.0019,
+    "SLV": 0.0008
+   }
+  },
+  "stress": [
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.0821,
+    "max_dd": -0.152,
+    "vol": 0.0821
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.3215,
+    "max_dd": -0.3661,
+    "vol": 0.2255
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.1099,
+    "max_dd": -0.172,
+    "vol": 0.0897
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.0703,
+    "max_dd": -0.1285,
+    "vol": 0.0741
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.3227,
+    "max_dd": -0.3258,
+    "vol": 0.2004
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.5477,
+    "max_dd": -0.5519,
+    "vol": 0.381
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.2366,
+    "max_dd": -0.324,
+    "vol": 0.1667
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.1816,
+    "max_dd": -0.2317,
+    "vol": 0.155
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.2521,
+    "max_dd": -0.34,
+    "vol": 0.1704
+   },
+   {
+    "period": "2008 GFC (peak-trough)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.2572,
+    "max_dd": -0.3264,
+    "vol": 0.1821
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.0491,
+    "max_dd": -0.1222,
+    "vol": 0.1424
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.188,
+    "max_dd": -0.2809,
+    "vol": 0.3856
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.0624,
+    "max_dd": -0.1373,
+    "vol": 0.1575
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.048,
+    "max_dd": -0.1153,
+    "vol": 0.1239
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.1407,
+    "max_dd": -0.2412,
+    "vol": 0.3456
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.2895,
+    "max_dd": -0.4071,
+    "vol": 0.6547
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.1754,
+    "max_dd": -0.2599,
+    "vol": 0.2878
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.1253,
+    "max_dd": -0.1769,
+    "vol": 0.2472
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.1875,
+    "max_dd": -0.2699,
+    "vol": 0.2966
+   },
+   {
+    "period": "GFC acute (Sep-Dec 2008)",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.1987,
+    "max_dd": -0.2927,
+    "vol": 0.3143
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.0164,
+    "max_dd": -0.0271,
+    "vol": 0.0574
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.1008,
+    "max_dd": -0.1047,
+    "vol": 0.1721
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.0296,
+    "max_dd": -0.0336,
+    "vol": 0.0698
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.007,
+    "max_dd": -0.0216,
+    "vol": 0.0571
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.0746,
+    "max_dd": -0.0835,
+    "vol": 0.1801
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.1784,
+    "max_dd": -0.1789,
+    "vol": 0.3628
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.0444,
+    "max_dd": -0.0634,
+    "vol": 0.1434
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.1037,
+    "max_dd": -0.1082,
+    "vol": 0.1944
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.071,
+    "max_dd": -0.0794,
+    "vol": 0.1608
+   },
+   {
+    "period": "2011 euro / US downgrade",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.0268,
+    "max_dd": -0.0596,
+    "vol": 0.1621
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.0033,
+    "max_dd": -0.0379,
+    "vol": 0.0397
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.062,
+    "max_dd": -0.0883,
+    "vol": 0.1128
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.0083,
+    "max_dd": -0.0404,
+    "vol": 0.0485
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.0055,
+    "max_dd": -0.0339,
+    "vol": 0.0388
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.0442,
+    "max_dd": -0.0634,
+    "vol": 0.11
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.1108,
+    "max_dd": -0.1282,
+    "vol": 0.2012
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.0224,
+    "max_dd": -0.0961,
+    "vol": 0.0977
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.0765,
+    "max_dd": -0.1048,
+    "vol": 0.1386
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.0336,
+    "max_dd": -0.0945,
+    "vol": 0.1169
+   },
+   {
+    "period": "2015-16 China / oil",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.0334,
+    "max_dd": -0.0955,
+    "vol": 0.1123
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.0084,
+    "max_dd": -0.0164,
+    "vol": 0.0271
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.0908,
+    "max_dd": -0.0978,
+    "vol": 0.0954
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.0178,
+    "max_dd": -0.0215,
+    "vol": 0.0286
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.0205,
+    "max_dd": -0.0243,
+    "vol": 0.0258
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.1011,
+    "max_dd": -0.1055,
+    "vol": 0.1153
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.187,
+    "max_dd": -0.1935,
+    "vol": 0.2056
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.0482,
+    "max_dd": -0.0577,
+    "vol": 0.0777
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.1244,
+    "max_dd": -0.1342,
+    "vol": 0.1323
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.0753,
+    "max_dd": -0.0854,
+    "vol": 0.0846
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.0827,
+    "max_dd": -0.0871,
+    "vol": 0.0719
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "HRP",
+    "return": -0.0107,
+    "max_dd": -0.018,
+    "vol": 0.0279
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Equal weight",
+    "return": -0.0985,
+    "max_dd": -0.1077,
+    "vol": 0.103
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Inverse variance",
+    "return": -0.0216,
+    "max_dd": -0.0245,
+    "vol": 0.0325
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Min variance",
+    "return": -0.0093,
+    "max_dd": -0.0138,
+    "vol": 0.0237
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "60/40",
+    "return": -0.1011,
+    "max_dd": -0.1055,
+    "vol": 0.1153
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "SPY",
+    "return": -0.187,
+    "max_dd": -0.1935,
+    "vol": 0.2056
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.0549,
+    "max_dd": -0.0618,
+    "vol": 0.0821
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.1012,
+    "max_dd": -0.1115,
+    "vol": 0.1129
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.0862,
+    "max_dd": -0.0942,
+    "vol": 0.0993
+   },
+   {
+    "period": "2018 Q4 sell-off",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.0507,
+    "max_dd": -0.0546,
+    "vol": 0.0691
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.072,
+    "max_dd": -0.0947,
+    "vol": 0.1333
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.2263,
+    "max_dd": -0.2282,
+    "vol": 0.4248
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.0869,
+    "max_dd": -0.0999,
+    "vol": 0.1462
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.049,
+    "max_dd": -0.0676,
+    "vol": 0.1018
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.1866,
+    "max_dd": -0.1889,
+    "vol": 0.3938
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.334,
+    "max_dd": -0.3372,
+    "vol": 0.7528
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.2378,
+    "max_dd": -0.2666,
+    "vol": 0.3853
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.3321,
+    "max_dd": -0.3349,
+    "vol": 0.6168
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.2753,
+    "max_dd": -0.2947,
+    "vol": 0.4333
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.1777,
+    "max_dd": -0.1982,
+    "vol": 0.2902
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "HRP",
+    "return": -0.0809,
+    "max_dd": -0.1,
+    "vol": 0.1402
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Equal weight",
+    "return": -0.2442,
+    "max_dd": -0.2411,
+    "vol": 0.4676
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Inverse variance",
+    "return": -0.103,
+    "max_dd": -0.1167,
+    "vol": 0.1751
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Min variance",
+    "return": -0.0783,
+    "max_dd": -0.0888,
+    "vol": 0.1249
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "60/40",
+    "return": -0.1866,
+    "max_dd": -0.1889,
+    "vol": 0.3938
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "SPY",
+    "return": -0.334,
+    "max_dd": -0.3372,
+    "vol": 0.7528
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.2603,
+    "max_dd": -0.2802,
+    "vol": 0.4131
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.2845,
+    "max_dd": -0.2807,
+    "vol": 0.5391
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.3152,
+    "max_dd": -0.3316,
+    "vol": 0.5247
+   },
+   {
+    "period": "2020 COVID crash",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.2531,
+    "max_dd": -0.2591,
+    "vol": 0.3711
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP",
+    "return": -0.1566,
+    "max_dd": -0.1551,
+    "vol": 0.0611
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight",
+    "return": -0.1419,
+    "max_dd": -0.1492,
+    "vol": 0.117
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance",
+    "return": -0.1568,
+    "max_dd": -0.1555,
+    "vol": 0.0626
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance",
+    "return": -0.1559,
+    "max_dd": -0.1561,
+    "vol": 0.0527
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "60/40",
+    "return": -0.2079,
+    "max_dd": -0.2077,
+    "vol": 0.1552
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "SPY",
+    "return": -0.2406,
+    "max_dd": -0.245,
+    "vol": 0.2417
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.2923,
+    "max_dd": -0.2903,
+    "vol": 0.1307
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.1531,
+    "max_dd": -0.1722,
+    "vol": 0.1383
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.29,
+    "max_dd": -0.2884,
+    "vol": 0.134
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset (2007+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.3223,
+    "max_dd": -0.3263,
+    "vol": 0.1268
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "HRP",
+    "return": -0.1668,
+    "max_dd": -0.1646,
+    "vol": 0.0623
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Equal weight",
+    "return": -0.1964,
+    "max_dd": -0.2031,
+    "vol": 0.1573
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Inverse variance",
+    "return": -0.169,
+    "max_dd": -0.1678,
+    "vol": 0.0688
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Min variance",
+    "return": -0.1691,
+    "max_dd": -0.1684,
+    "vol": 0.0599
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "60/40",
+    "return": -0.2079,
+    "max_dd": -0.2077,
+    "vol": 0.1552
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "SPY",
+    "return": -0.2406,
+    "max_dd": -0.245,
+    "vol": 0.2417
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "HRP (10% vol)",
+    "return": -0.3153,
+    "max_dd": -0.3108,
+    "vol": 0.1329
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Equal weight (10% vol)",
+    "return": -0.168,
+    "max_dd": -0.1733,
+    "vol": 0.1287
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Inverse variance (10% vol)",
+    "return": -0.3058,
+    "max_dd": -0.3038,
+    "vol": 0.14
+   },
+   {
+    "period": "2022 inflation / rates",
+    "universe": "Multi-asset + crypto (2017+)",
+    "strategy": "Min variance (10% vol)",
+    "return": -0.3386,
+    "max_dd": -0.3371,
+    "vol": 0.1377
+   }
+  ]
+ },
+ "crypto": {
+  "avg_corr_within_crypto_2021plus": 0.543,
+  "crypto_weight_mean_HRP": 0.0041,
+  "crypto_weight_mean_Equal weight": 0.0869,
+  "crypto_weight_mean_Inverse variance": 0.0029,
+  "crypto_weight_mean_Min variance": 0.0006,
+  "crypto_risk_contribution_mean": {
+   "HRP": 0.0107,
+   "Equal weight": 0.375,
+   "Inverse variance": 0.0082
+  },
+  "btc_spy_corr_by_year": {
+   "2018": 0.072,
+   "2019": -0.123,
+   "2020": 0.428,
+   "2021": 0.26,
+   "2022": 0.564,
+   "2023": 0.152,
+   "2024": 0.36,
+   "2025": 0.422,
+   "2026": 0.479
+  },
+  "covid_returns": {
+   "SPY": -0.334,
+   "BTC": -0.367,
+   "ETH": -0.521,
+   "GLD": -0.031,
+   "TLT": 0.142,
+   "JPY": -0.006,
+   "USO": -0.554
+  },
+  "2022_returns": {
+   "SPY": -0.241,
+   "QQQ": -0.337,
+   "BTC": -0.586,
+   "ETH": -0.648,
+   "GLD": -0.088,
+   "TLT": -0.312,
+   "IEF": -0.162,
+   "DXY": 0.184,
+   "USO": 0.305
+  }
+ },
+ "sensitivity": {
+  "lookback_freq": [
+   {
+    "lookback": 63,
+    "rebalance": "W",
+    "strategy": "HRP",
+    "Sharpe": 0.488,
+    "Volatility": 0.044,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 6.411
+   },
+   {
+    "lookback": 63,
+    "rebalance": "W",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.651,
+    "Volatility": 0.045,
+    "Max drawdown": -0.164,
+    "Turnover / yr": 1.568
+   },
+   {
+    "lookback": 63,
+    "rebalance": "W",
+    "strategy": "Min variance",
+    "Sharpe": 0.381,
+    "Volatility": 0.04,
+    "Max drawdown": -0.171,
+    "Turnover / yr": 6.61
+   },
+   {
+    "lookback": 63,
+    "rebalance": "M",
+    "strategy": "HRP",
+    "Sharpe": 0.704,
+    "Volatility": 0.044,
+    "Max drawdown": -0.153,
+    "Turnover / yr": 2.145
+   },
+   {
+    "lookback": 63,
+    "rebalance": "M",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.745,
+    "Volatility": 0.045,
+    "Max drawdown": -0.159,
+    "Turnover / yr": 0.91
+   },
+   {
+    "lookback": 63,
+    "rebalance": "M",
+    "strategy": "Min variance",
+    "Sharpe": 0.534,
+    "Volatility": 0.04,
+    "Max drawdown": -0.167,
+    "Turnover / yr": 3.258
+   },
+   {
+    "lookback": 63,
+    "rebalance": "Q",
+    "strategy": "HRP",
+    "Sharpe": 0.746,
+    "Volatility": 0.043,
+    "Max drawdown": -0.156,
+    "Turnover / yr": 0.997
+   },
+   {
+    "lookback": 63,
+    "rebalance": "Q",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.749,
+    "Volatility": 0.045,
+    "Max drawdown": -0.156,
+    "Turnover / yr": 0.605
+   },
+   {
+    "lookback": 63,
+    "rebalance": "Q",
+    "strategy": "Min variance",
+    "Sharpe": 0.539,
+    "Volatility": 0.04,
+    "Max drawdown": -0.177,
+    "Turnover / yr": 1.845
+   },
+   {
+    "lookback": 126,
+    "rebalance": "W",
+    "strategy": "HRP",
+    "Sharpe": 0.565,
+    "Volatility": 0.043,
+    "Max drawdown": -0.164,
+    "Turnover / yr": 4.186
+   },
+   {
+    "lookback": 126,
+    "rebalance": "W",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.688,
+    "Volatility": 0.045,
+    "Max drawdown": -0.159,
+    "Turnover / yr": 0.857
+   },
+   {
+    "lookback": 126,
+    "rebalance": "W",
+    "strategy": "Min variance",
+    "Sharpe": 0.375,
+    "Volatility": 0.039,
+    "Max drawdown": -0.171,
+    "Turnover / yr": 3.48
+   },
+   {
+    "lookback": 126,
+    "rebalance": "M",
+    "strategy": "HRP",
+    "Sharpe": 0.641,
+    "Volatility": 0.043,
+    "Max drawdown": -0.163,
+    "Turnover / yr": 1.554
+   },
+   {
+    "lookback": 126,
+    "rebalance": "M",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.736,
+    "Volatility": 0.045,
+    "Max drawdown": -0.158,
+    "Turnover / yr": 0.527
+   },
+   {
+    "lookback": 126,
+    "rebalance": "M",
+    "strategy": "Min variance",
+    "Sharpe": 0.501,
+    "Volatility": 0.039,
+    "Max drawdown": -0.17,
+    "Turnover / yr": 1.827
+   },
+   {
+    "lookback": 126,
+    "rebalance": "Q",
+    "strategy": "HRP",
+    "Sharpe": 0.681,
+    "Volatility": 0.043,
+    "Max drawdown": -0.166,
+    "Turnover / yr": 0.776
+   },
+   {
+    "lookback": 126,
+    "rebalance": "Q",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.752,
+    "Volatility": 0.045,
+    "Max drawdown": -0.159,
+    "Turnover / yr": 0.377
+   },
+   {
+    "lookback": 126,
+    "rebalance": "Q",
+    "strategy": "Min variance",
+    "Sharpe": 0.593,
+    "Volatility": 0.038,
+    "Max drawdown": -0.177,
+    "Turnover / yr": 1.132
+   },
+   {
+    "lookback": 252,
+    "rebalance": "W",
+    "strategy": "HRP",
+    "Sharpe": 0.625,
+    "Volatility": 0.043,
+    "Max drawdown": -0.168,
+    "Turnover / yr": 2.721
+   },
+   {
+    "lookback": 252,
+    "rebalance": "W",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.715,
+    "Volatility": 0.045,
+    "Max drawdown": -0.163,
+    "Turnover / yr": 0.507
+   },
+   {
+    "lookback": 252,
+    "rebalance": "W",
+    "strategy": "Min variance",
+    "Sharpe": 0.437,
+    "Volatility": 0.038,
+    "Max drawdown": -0.173,
+    "Turnover / yr": 1.878
+   },
+   {
+    "lookback": 252,
+    "rebalance": "M",
+    "strategy": "HRP",
+    "Sharpe": 0.7,
+    "Volatility": 0.044,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 1.219
+   },
+   {
+    "lookback": 252,
+    "rebalance": "M",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.76,
+    "Volatility": 0.046,
+    "Max drawdown": -0.163,
+    "Turnover / yr": 0.314
+   },
+   {
+    "lookback": 252,
+    "rebalance": "M",
+    "strategy": "Min variance",
+    "Sharpe": 0.51,
+    "Volatility": 0.039,
+    "Max drawdown": -0.172,
+    "Turnover / yr": 1.075
+   },
+   {
+    "lookback": 252,
+    "rebalance": "Q",
+    "strategy": "HRP",
+    "Sharpe": 0.728,
+    "Volatility": 0.044,
+    "Max drawdown": -0.164,
+    "Turnover / yr": 0.622
+   },
+   {
+    "lookback": 252,
+    "rebalance": "Q",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.774,
+    "Volatility": 0.045,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 0.24
+   },
+   {
+    "lookback": 252,
+    "rebalance": "Q",
+    "strategy": "Min variance",
+    "Sharpe": 0.529,
+    "Volatility": 0.038,
+    "Max drawdown": -0.174,
+    "Turnover / yr": 0.693
+   },
+   {
+    "lookback": 504,
+    "rebalance": "W",
+    "strategy": "HRP",
+    "Sharpe": 0.654,
+    "Volatility": 0.045,
+    "Max drawdown": -0.161,
+    "Turnover / yr": 1.814
+   },
+   {
+    "lookback": 504,
+    "rebalance": "W",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.76,
+    "Volatility": 0.046,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 0.346
+   },
+   {
+    "lookback": 504,
+    "rebalance": "W",
+    "strategy": "Min variance",
+    "Sharpe": 0.449,
+    "Volatility": 0.039,
+    "Max drawdown": -0.174,
+    "Turnover / yr": 0.945
+   },
+   {
+    "lookback": 504,
+    "rebalance": "M",
+    "strategy": "HRP",
+    "Sharpe": 0.691,
+    "Volatility": 0.045,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 0.806
+   },
+   {
+    "lookback": 504,
+    "rebalance": "M",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.806,
+    "Volatility": 0.046,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 0.2
+   },
+   {
+    "lookback": 504,
+    "rebalance": "M",
+    "strategy": "Min variance",
+    "Sharpe": 0.503,
+    "Volatility": 0.039,
+    "Max drawdown": -0.174,
+    "Turnover / yr": 0.54
+   },
+   {
+    "lookback": 504,
+    "rebalance": "Q",
+    "strategy": "HRP",
+    "Sharpe": 0.692,
+    "Volatility": 0.044,
+    "Max drawdown": -0.169,
+    "Turnover / yr": 0.474
+   },
+   {
+    "lookback": 504,
+    "rebalance": "Q",
+    "strategy": "Inverse variance",
+    "Sharpe": 0.834,
+    "Volatility": 0.045,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 0.15
+   },
+   {
+    "lookback": 504,
+    "rebalance": "Q",
+    "strategy": "Min variance",
+    "Sharpe": 0.541,
+    "Volatility": 0.038,
+    "Max drawdown": -0.173,
+    "Turnover / yr": 0.37
+   }
+  ],
+  "linkage_cov": [
+   {
+    "linkage": "single",
+    "cov": "sample",
+    "Sharpe": 0.643,
+    "Volatility": 0.047,
+    "Max drawdown": -0.165,
+    "Turnover / yr": 1.306,
+    "Effective N": 10.035
+   },
+   {
+    "linkage": "single",
+    "cov": "ledoit_wolf",
+    "Sharpe": 0.659,
+    "Volatility": 0.048,
+    "Max drawdown": -0.166,
+    "Turnover / yr": 1.087,
+    "Effective N": 12.165
+   },
+   {
+    "linkage": "single",
+    "cov": "winsorized",
+    "Sharpe": 0.626,
+    "Volatility": 0.047,
+    "Max drawdown": -0.163,
+    "Turnover / yr": 1.177,
+    "Effective N": 10.063
+   },
+   {
+    "linkage": "average",
+    "cov": "sample",
+    "Sharpe": 0.592,
+    "Volatility": 0.048,
+    "Max drawdown": -0.186,
+    "Turnover / yr": 1.19,
+    "Effective N": 10.119
+   },
+   {
+    "linkage": "average",
+    "cov": "ledoit_wolf",
+    "Sharpe": 0.612,
+    "Volatility": 0.049,
+    "Max drawdown": -0.181,
+    "Turnover / yr": 1.062,
+    "Effective N": 12.301
+   },
+   {
+    "linkage": "average",
+    "cov": "winsorized",
+    "Sharpe": 0.604,
+    "Volatility": 0.048,
+    "Max drawdown": -0.171,
+    "Turnover / yr": 1.13,
+    "Effective N": 10.18
+   },
+   {
+    "linkage": "complete",
+    "cov": "sample",
+    "Sharpe": 0.565,
+    "Volatility": 0.047,
+    "Max drawdown": -0.167,
+    "Turnover / yr": 1.398,
+    "Effective N": 10.209
+   },
+   {
+    "linkage": "complete",
+    "cov": "ledoit_wolf",
+    "Sharpe": 0.616,
+    "Volatility": 0.049,
+    "Max drawdown": -0.177,
+    "Turnover / yr": 1.263,
+    "Effective N": 12.313
+   },
+   {
+    "linkage": "complete",
+    "cov": "winsorized",
+    "Sharpe": 0.54,
+    "Volatility": 0.048,
+    "Max drawdown": -0.169,
+    "Turnover / yr": 1.315,
+    "Effective N": 10.342
+   },
+   {
+    "linkage": "ward",
+    "cov": "sample",
+    "Sharpe": 0.557,
+    "Volatility": 0.047,
+    "Max drawdown": -0.176,
+    "Turnover / yr": 1.022,
+    "Effective N": 9.971
+   },
+   {
+    "linkage": "ward",
+    "cov": "ledoit_wolf",
+    "Sharpe": 0.594,
+    "Volatility": 0.049,
+    "Max drawdown": -0.178,
+    "Turnover / yr": 0.945,
+    "Effective N": 12.183
+   },
+   {
+    "linkage": "ward",
+    "cov": "winsorized",
+    "Sharpe": 0.573,
+    "Volatility": 0.047,
+    "Max drawdown": -0.166,
+    "Turnover / yr": 1.077,
+    "Effective N": 10.164
+   }
+  ],
+  "costs": {
+   "0": {
+    "Equal weight": 0.723,
+    "HRP": 0.671,
+    "Inverse variance": 0.662,
+    "Min variance": 0.52
+   },
+   "10": {
+    "Equal weight": 0.721,
+    "HRP": 0.643,
+    "Inverse variance": 0.654,
+    "Min variance": 0.492
+   },
+   "25": {
+    "Equal weight": 0.717,
+    "HRP": 0.6,
+    "Inverse variance": 0.643,
+    "Min variance": 0.451
+   },
+   "50": {
+    "Equal weight": 0.711,
+    "HRP": 0.527,
+    "Inverse variance": 0.624,
+    "Min variance": 0.382
+   }
+  },
+  "ablation": [
+   {
+    "universe": "All classes",
+    "strategy": "HRP",
+    "CAGR": 0.03,
+    "Volatility": 0.047,
+    "Sharpe": 0.643,
+    "Max drawdown": -0.165
+   },
+   {
+    "universe": "All classes",
+    "strategy": "HRP (10% vol)",
+    "CAGR": 0.032,
+    "Volatility": 0.105,
+    "Sharpe": 0.353,
+    "Max drawdown": -0.324
+   },
+   {
+    "universe": "All classes",
+    "strategy": "Equal weight",
+    "CAGR": 0.077,
+    "Volatility": 0.112,
+    "Sharpe": 0.721,
+    "Max drawdown": -0.366
+   },
+   {
+    "universe": "All classes",
+    "strategy": "Equal weight (10% vol)",
+    "CAGR": 0.067,
+    "Volatility": 0.116,
+    "Sharpe": 0.616,
+    "Max drawdown": -0.335
+   },
+   {
+    "universe": "All classes",
+    "strategy": "Inverse variance",
+    "CAGR": 0.032,
+    "Volatility": 0.049,
+    "Sharpe": 0.654,
+    "Max drawdown": -0.172
+   },
+   {
+    "universe": "All classes",
+    "strategy": "Inverse variance (10% vol)",
+    "CAGR": 0.033,
+    "Volatility": 0.106,
+    "Sharpe": 0.355,
+    "Max drawdown": -0.34
+   },
+   {
+    "universe": "No FX",
+    "strategy": "HRP",
+    "CAGR": 0.051,
+    "Volatility": 0.06,
+    "Sharpe": 0.872,
+    "Max drawdown": -0.163
+   },
+   {
+    "universe": "No FX",
+    "strategy": "HRP (10% vol)",
+    "CAGR": 0.074,
+    "Volatility": 0.113,
+    "Sharpe": 0.69,
+    "Max drawdown": -0.328
+   },
+   {
+    "universe": "No FX",
+    "strategy": "Equal weight",
+    "CAGR": 0.098,
+    "Volatility": 0.137,
+    "Sharpe": 0.754,
+    "Max drawdown": -0.407
+   },
+   {
+    "universe": "No FX",
+    "strategy": "Equal weight (10% vol)",
+    "CAGR": 0.078,
+    "Volatility": 0.116,
+    "Sharpe": 0.703,
+    "Max drawdown": -0.323
+   },
+   {
+    "universe": "No FX",
+    "strategy": "Inverse variance",
+    "CAGR": 0.054,
+    "Volatility": 0.063,
+    "Sharpe": 0.863,
+    "Max drawdown": -0.173
+   },
+   {
+    "universe": "No FX",
+    "strategy": "Inverse variance (10% vol)",
+    "CAGR": 0.072,
+    "Volatility": 0.116,
+    "Sharpe": 0.66,
+    "Max drawdown": -0.345
+   },
+   {
+    "universe": "No commodities",
+    "strategy": "HRP",
+    "CAGR": 0.026,
+    "Volatility": 0.046,
+    "Sharpe": 0.591,
+    "Max drawdown": -0.171
+   },
+   {
+    "universe": "No commodities",
+    "strategy": "HRP (10% vol)",
+    "CAGR": 0.026,
+    "Volatility": 0.102,
+    "Sharpe": 0.301,
+    "Max drawdown": -0.326
+   },
+   {
+    "universe": "No commodities",
+    "strategy": "Equal weight",
+    "CAGR": 0.079,
+    "Volatility": 0.114,
+    "Sharpe": 0.719,
+    "Max drawdown": -0.365
+   },
+   {
+    "universe": "No commodities",
+    "strategy": "Equal weight (10% vol)",
+    "CAGR": 0.073,
+    "Volatility": 0.117,
+    "Sharpe": 0.664,
+    "Max drawdown": -0.312
+   },
+   {
+    "universe": "No commodities",
+    "strategy": "Inverse variance",
+    "CAGR": 0.03,
+    "Volatility": 0.048,
+    "Sharpe": 0.632,
+    "Max drawdown": -0.168
+   },
+   {
+    "universe": "No commodities",
+    "strategy": "Inverse variance (10% vol)",
+    "CAGR": 0.03,
+    "Volatility": 0.107,
+    "Sharpe": 0.335,
+    "Max drawdown": -0.343
+   },
+   {
+    "universe": "No bonds",
+    "strategy": "HRP",
+    "CAGR": 0.025,
+    "Volatility": 0.066,
+    "Sharpe": 0.415,
+    "Max drawdown": -0.24
+   },
+   {
+    "universe": "No bonds",
+    "strategy": "HRP (10% vol)",
+    "CAGR": 0.013,
+    "Volatility": 0.116,
+    "Sharpe": 0.166,
+    "Max drawdown": -0.391
+   },
+   {
+    "universe": "No bonds",
+    "strategy": "Equal weight",
+    "CAGR": 0.083,
+    "Volatility": 0.132,
+    "Sharpe": 0.673,
+    "Max drawdown": -0.415
+   },
+   {
+    "universe": "No bonds",
+    "strategy": "Equal weight (10% vol)",
+    "CAGR": 0.066,
+    "Volatility": 0.116,
+    "Sharpe": 0.615,
+    "Max drawdown": -0.326
+   },
+   {
+    "universe": "No bonds",
+    "strategy": "Inverse variance",
+    "CAGR": 0.031,
+    "Volatility": 0.073,
+    "Sharpe": 0.459,
+    "Max drawdown": -0.272
+   },
+   {
+    "universe": "No bonds",
+    "strategy": "Inverse variance (10% vol)",
+    "CAGR": 0.02,
+    "Volatility": 0.116,
+    "Sharpe": 0.225,
+    "Max drawdown": -0.392
+   },
+   {
+    "universe": "Equities only",
+    "strategy": "HRP",
+    "CAGR": 0.107,
+    "Volatility": 0.156,
+    "Sharpe": 0.731,
+    "Max drawdown": -0.401
+   },
+   {
+    "universe": "Equities only",
+    "strategy": "HRP (10% vol)",
+    "CAGR": 0.085,
+    "Volatility": 0.122,
+    "Sharpe": 0.728,
+    "Max drawdown": -0.302
+   },
+   {
+    "universe": "Equities only",
+    "strategy": "Equal weight",
+    "CAGR": 0.121,
+    "Volatility": 0.19,
+    "Sharpe": 0.699,
+    "Max drawdown": -0.516
+   },
+   {
+    "universe": "Equities only",
+    "strategy": "Equal weight (10% vol)",
+    "CAGR": 0.086,
+    "Volatility": 0.117,
+    "Sharpe": 0.761,
+    "Max drawdown": -0.285
+   },
+   {
+    "universe": "Equities only",
+    "strategy": "Inverse variance",
+    "CAGR": 0.105,
+    "Volatility": 0.161,
+    "Sharpe": 0.7,
+    "Max drawdown": -0.418
+   },
+   {
+    "universe": "Equities only",
+    "strategy": "Inverse variance (10% vol)",
+    "CAGR": 0.079,
+    "Volatility": 0.121,
+    "Sharpe": 0.692,
+    "Max drawdown": -0.306
+   }
+  ],
+  "crypto_ablation": [
+   {
+    "universe": "With crypto",
+    "strategy": "HRP",
+    "CAGR": 0.022,
+    "Volatility": 0.049,
+    "Sharpe": 0.47,
+    "Max drawdown": -0.2
+   },
+   {
+    "universe": "With crypto",
+    "strategy": "Equal weight",
+    "CAGR": 0.127,
+    "Volatility": 0.127,
+    "Sharpe": 1.001,
+    "Max drawdown": -0.246
+   },
+   {
+    "universe": "With crypto",
+    "strategy": "Inverse variance",
+    "CAGR": 0.027,
+    "Volatility": 0.052,
+    "Sharpe": 0.532,
+    "Max drawdown": -0.19
+   },
+   {
+    "universe": "Without crypto",
+    "strategy": "HRP",
+    "CAGR": 0.021,
+    "Volatility": 0.049,
+    "Sharpe": 0.448,
+    "Max drawdown": -0.203
+   },
+   {
+    "universe": "Without crypto",
+    "strategy": "Equal weight",
+    "CAGR": 0.09,
+    "Volatility": 0.104,
+    "Sharpe": 0.879,
+    "Max drawdown": -0.222
+   },
+   {
+    "universe": "Without crypto",
+    "strategy": "Inverse variance",
+    "CAGR": 0.025,
+    "Volatility": 0.052,
+    "Sharpe": 0.503,
+    "Max drawdown": -0.19
+   }
+  ]
+ },
+ "stability": {
+  "63d_single": {
+   "mean_ARI": 0.687,
+   "GFC_ARI": 0.632,
+   "calm_2013_2019_ARI": 0.701
+  },
+  "63d_average": {
+   "mean_ARI": 0.727,
+   "GFC_ARI": 0.722,
+   "calm_2013_2019_ARI": 0.734
+  },
+  "252d_single": {
+   "mean_ARI": 0.885,
+   "GFC_ARI": 0.708,
+   "calm_2013_2019_ARI": 0.908
+  },
+  "252d_average": {
+   "mean_ARI": 0.898,
+   "GFC_ARI": 0.865,
+   "calm_2013_2019_ARI": 0.902
+  },
+  "504d_single": {
+   "mean_ARI": 0.944,
+   "GFC_ARI": 0.914,
+   "calm_2013_2019_ARI": 0.947
+  },
+  "504d_average": {
+   "mean_ARI": 0.94,
+   "GFC_ARI": 0.905,
+   "calm_2013_2019_ARI": 0.93
+  },
+  "most_stable_pairs": {
+   "GLD-SLV": 1.0,
+   "TIP-TLT": 1.0,
+   "SPY-EFA": 1.0,
+   "EEM-EFA": 1.0,
+   "EEM-SPY": 1.0,
+   "JPM-BAC": 1.0,
+   "USO-DBC": 1.0,
+   "TLT-IEF": 1.0,
+   "TIP-IEF": 1.0,
+   "XLU-VNQ": 0.976
+  },
+  "most_stable_cross_class_pairs": {
+   "XLU-VNQ": 0.976,
+   "BAC-EFA": 0.952,
+   "BAC-SPY": 0.952,
+   "BAC-EEM": 0.952,
+   "JPM-EFA": 0.952,
+   "JPM-SPY": 0.952,
+   "JPM-EEM": 0.952,
+   "MSFT-EFA": 0.865,
+   "IBM-EFA": 0.865,
+   "IBM-EEM": 0.865
+  }
+ }
+}

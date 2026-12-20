@@ -1,0 +1,101 @@
+,period,universe,strategy,return,max_dd,vol
+0,2008 GFC (peak-trough),Multi-asset (2007+),HRP,-0.0821,-0.152,0.0821
+1,2008 GFC (peak-trough),Multi-asset (2007+),Equal weight,-0.3215,-0.3661,0.2255
+2,2008 GFC (peak-trough),Multi-asset (2007+),Inverse variance,-0.1099,-0.172,0.0897
+3,2008 GFC (peak-trough),Multi-asset (2007+),Min variance,-0.0703,-0.1285,0.0741
+4,2008 GFC (peak-trough),Multi-asset (2007+),60/40,-0.3227,-0.3258,0.2004
+5,2008 GFC (peak-trough),Multi-asset (2007+),SPY,-0.5477,-0.5519,0.381
+6,2008 GFC (peak-trough),Multi-asset (2007+),HRP (10% vol),-0.2366,-0.324,0.1667
+7,2008 GFC (peak-trough),Multi-asset (2007+),Equal weight (10% vol),-0.1816,-0.2317,0.155
+8,2008 GFC (peak-trough),Multi-asset (2007+),Inverse variance (10% vol),-0.2521,-0.34,0.1704
+9,2008 GFC (peak-trough),Multi-asset (2007+),Min variance (10% vol),-0.2572,-0.3264,0.1821
+10,GFC acute (Sep-Dec 2008),Multi-asset (2007+),HRP,-0.0491,-0.1222,0.1424
+11,GFC acute (Sep-Dec 2008),Multi-asset (2007+),Equal weight,-0.188,-0.2809,0.3856
+12,GFC acute (Sep-Dec 2008),Multi-asset (2007+),Inverse variance,-0.0624,-0.1373,0.1575
+13,GFC acute (Sep-Dec 2008),Multi-asset (2007+),Min variance,-0.048,-0.1153,0.1239
+14,GFC acute (Sep-Dec 2008),Multi-asset (2007+),60/40,-0.1407,-0.2412,0.3456
+15,GFC acute (Sep-Dec 2008),Multi-asset (2007+),SPY,-0.2895,-0.4071,0.6547
+16,GFC acute (Sep-Dec 2008),Multi-asset (2007+),HRP (10% vol),-0.1754,-0.2599,0.2878
+17,GFC acute (Sep-Dec 2008),Multi-asset (2007+),Equal weight (10% vol),-0.1253,-0.1769,0.2472
+18,GFC acute (Sep-Dec 2008),Multi-asset (2007+),Inverse variance (10% vol),-0.1875,-0.2699,0.2966
+19,GFC acute (Sep-Dec 2008),Multi-asset (2007+),Min variance (10% vol),-0.1987,-0.2927,0.3143
+20,2011 euro / US downgrade,Multi-asset (2007+),HRP,-0.0164,-0.0271,0.0574
+21,2011 euro / US downgrade,Multi-asset (2007+),Equal weight,-0.1008,-0.1047,0.1721
+22,2011 euro / US downgrade,Multi-asset (2007+),Inverse variance,-0.0296,-0.0336,0.0698
+23,2011 euro / US downgrade,Multi-asset (2007+),Min variance,-0.007,-0.0216,0.0571
+24,2011 euro / US downgrade,Multi-asset (2007+),60/40,-0.0746,-0.0835,0.1801
+25,2011 euro / US downgrade,Multi-asset (2007+),SPY,-0.1784,-0.1789,0.3628
+26,2011 euro / US downgrade,Multi-asset (2007+),HRP (10% vol),-0.0444,-0.0634,0.1434
+27,2011 euro / US downgrade,Multi-asset (2007+),Equal weight (10% vol),-0.1037,-0.1082,0.1944
+28,2011 euro / US downgrade,Multi-asset (2007+),Inverse variance (10% vol),-0.071,-0.0794,0.1608
+29,2011 euro / US downgrade,Multi-asset (2007+),Min variance (10% vol),-0.0268,-0.0596,0.1621
+30,2015-16 China / oil,Multi-asset (2007+),HRP,-0.0033,-0.0379,0.0397
+31,2015-16 China / oil,Multi-asset (2007+),Equal weight,-0.062,-0.0883,0.1128
+32,2015-16 China / oil,Multi-asset (2007+),Inverse variance,-0.0083,-0.0404,0.0485
+33,2015-16 China / oil,Multi-asset (2007+),Min variance,-0.0055,-0.0339,0.0388
+34,2015-16 China / oil,Multi-asset (2007+),60/40,-0.0442,-0.0634,0.11
+35,2015-16 China / oil,Multi-asset (2007+),SPY,-0.1108,-0.1282,0.2012
+36,2015-16 China / oil,Multi-asset (2007+),HRP (10% vol),-0.0224,-0.0961,0.0977
+37,2015-16 China / oil,Multi-asset (2007+),Equal weight (10% vol),-0.0765,-0.1048,0.1386
+38,2015-16 China / oil,Multi-asset (2007+),Inverse variance (10% vol),-0.0336,-0.0945,0.1169
+39,2015-16 China / oil,Multi-asset (2007+),Min variance (10% vol),-0.0334,-0.0955,0.1123
+40,2018 Q4 sell-off,Multi-asset (2007+),HRP,-0.0084,-0.0164,0.0271
+41,2018 Q4 sell-off,Multi-asset (2007+),Equal weight,-0.0908,-0.0978,0.0954
+42,2018 Q4 sell-off,Multi-asset (2007+),Inverse variance,-0.0178,-0.0215,0.0286
+43,2018 Q4 sell-off,Multi-asset (2007+),Min variance,-0.0205,-0.0243,0.0258
+44,2018 Q4 sell-off,Multi-asset (2007+),60/40,-0.1011,-0.1055,0.1153
+45,2018 Q4 sell-off,Multi-asset (2007+),SPY,-0.187,-0.1935,0.2056
+46,2018 Q4 sell-off,Multi-asset (2007+),HRP (10% vol),-0.0482,-0.0577,0.0777
+47,2018 Q4 sell-off,Multi-asset (2007+),Equal weight (10% vol),-0.1244,-0.1342,0.1323
+48,2018 Q4 sell-off,Multi-asset (2007+),Inverse variance (10% vol),-0.0753,-0.0854,0.0846
+49,2018 Q4 sell-off,Multi-asset (2007+),Min variance (10% vol),-0.0827,-0.0871,0.0719
+50,2018 Q4 sell-off,Multi-asset + crypto (2017+),HRP,-0.0107,-0.018,0.0279
+51,2018 Q4 sell-off,Multi-asset + crypto (2017+),Equal weight,-0.0985,-0.1077,0.103
+52,2018 Q4 sell-off,Multi-asset + crypto (2017+),Inverse variance,-0.0216,-0.0245,0.0325
+53,2018 Q4 sell-off,Multi-asset + crypto (2017+),Min variance,-0.0093,-0.0138,0.0237
+54,2018 Q4 sell-off,Multi-asset + crypto (2017+),60/40,-0.1011,-0.1055,0.1153
+55,2018 Q4 sell-off,Multi-asset + crypto (2017+),SPY,-0.187,-0.1935,0.2056
+56,2018 Q4 sell-off,Multi-asset + crypto (2017+),HRP (10% vol),-0.0549,-0.0618,0.0821
+57,2018 Q4 sell-off,Multi-asset + crypto (2017+),Equal weight (10% vol),-0.1012,-0.1115,0.1129
+58,2018 Q4 sell-off,Multi-asset + crypto (2017+),Inverse variance (10% vol),-0.0862,-0.0942,0.0993
+59,2018 Q4 sell-off,Multi-asset + crypto (2017+),Min variance (10% vol),-0.0507,-0.0546,0.0691
+60,2020 COVID crash,Multi-asset (2007+),HRP,-0.072,-0.0947,0.1333
+61,2020 COVID crash,Multi-asset (2007+),Equal weight,-0.2263,-0.2282,0.4248
+62,2020 COVID crash,Multi-asset (2007+),Inverse variance,-0.0869,-0.0999,0.1462
+63,2020 COVID crash,Multi-asset (2007+),Min variance,-0.049,-0.0676,0.1018
+64,2020 COVID crash,Multi-asset (2007+),60/40,-0.1866,-0.1889,0.3938
+65,2020 COVID crash,Multi-asset (2007+),SPY,-0.334,-0.3372,0.7528
+66,2020 COVID crash,Multi-asset (2007+),HRP (10% vol),-0.2378,-0.2666,0.3853
+67,2020 COVID crash,Multi-asset (2007+),Equal weight (10% vol),-0.3321,-0.3349,0.6168
+68,2020 COVID crash,Multi-asset (2007+),Inverse variance (10% vol),-0.2753,-0.2947,0.4333
+69,2020 COVID crash,Multi-asset (2007+),Min variance (10% vol),-0.1777,-0.1982,0.2902
+70,2020 COVID crash,Multi-asset + crypto (2017+),HRP,-0.0809,-0.1,0.1402
+71,2020 COVID crash,Multi-asset + crypto (2017+),Equal weight,-0.2442,-0.2411,0.4676
+72,2020 COVID crash,Multi-asset + crypto (2017+),Inverse variance,-0.103,-0.1167,0.1751
+73,2020 COVID crash,Multi-asset + crypto (2017+),Min variance,-0.0783,-0.0888,0.1249
+74,2020 COVID crash,Multi-asset + crypto (2017+),60/40,-0.1866,-0.1889,0.3938
+75,2020 COVID crash,Multi-asset + crypto (2017+),SPY,-0.334,-0.3372,0.7528
+76,2020 COVID crash,Multi-asset + crypto (2017+),HRP (10% vol),-0.2603,-0.2802,0.4131
+77,2020 COVID crash,Multi-asset + crypto (2017+),Equal weight (10% vol),-0.2845,-0.2807,0.5391
+78,2020 COVID crash,Multi-asset + crypto (2017+),Inverse variance (10% vol),-0.3152,-0.3316,0.5247
+79,2020 COVID crash,Multi-asset + crypto (2017+),Min variance (10% vol),-0.2531,-0.2591,0.3711
+80,2022 inflation / rates,Multi-asset (2007+),HRP,-0.1566,-0.1551,0.0611
+81,2022 inflation / rates,Multi-asset (2007+),Equal weight,-0.1419,-0.1492,0.117
+82,2022 inflation / rates,Multi-asset (2007+),Inverse variance,-0.1568,-0.1555,0.0626
+83,2022 inflation / rates,Multi-asset (2007+),Min variance,-0.1559,-0.1561,0.0527
+84,2022 inflation / rates,Multi-asset (2007+),60/40,-0.2079,-0.2077,0.1552
+85,2022 inflation / rates,Multi-asset (2007+),SPY,-0.2406,-0.245,0.2417
+86,2022 inflation / rates,Multi-asset (2007+),HRP (10% vol),-0.2923,-0.2903,0.1307
+87,2022 inflation / rates,Multi-asset (2007+),Equal weight (10% vol),-0.1531,-0.1722,0.1383
+88,2022 inflation / rates,Multi-asset (2007+),Inverse variance (10% vol),-0.29,-0.2884,0.134
+89,2022 inflation / rates,Multi-asset (2007+),Min variance (10% vol),-0.3223,-0.3263,0.1268
+90,2022 inflation / rates,Multi-asset + crypto (2017+),HRP,-0.1668,-0.1646,0.0623
+91,2022 inflation / rates,Multi-asset + crypto (2017+),Equal weight,-0.1964,-0.2031,0.1573
+92,2022 inflation / rates,Multi-asset + crypto (2017+),Inverse variance,-0.169,-0.1678,0.0688
+93,2022 inflation / rates,Multi-asset + crypto (2017+),Min variance,-0.1691,-0.1684,0.0599
+94,2022 inflation / rates,Multi-asset + crypto (2017+),60/40,-0.2079,-0.2077,0.1552
+95,2022 inflation / rates,Multi-asset + crypto (2017+),SPY,-0.2406,-0.245,0.2417
+96,2022 inflation / rates,Multi-asset + crypto (2017+),HRP (10% vol),-0.3153,-0.3108,0.1329
+97,2022 inflation / rates,Multi-asset + crypto (2017+),Equal weight (10% vol),-0.168,-0.1733,0.1287
+98,2022 inflation / rates,Multi-asset + crypto (2017+),Inverse variance (10% vol),-0.3058,-0.3038,0.14
+99,2022 inflation / rates,Multi-asset + crypto (2017+),Min variance (10% vol),-0.3386,-0.3371,0.1377
