@@ -2,6 +2,8 @@
 
 **Hierarchical Risk Parity across stocks, bonds, commodities, currencies and crypto.**
 
+**Live dashboard:** https://hrp-explorer.streamlit.app
+
 Hierarchical Risk Parity (HRP) builds a portfolio by grouping assets that move together into a tree and spreading
 risk across the groups, instead of inverting a covariance matrix. This project tests whether it beats simple
 allocations once a portfolio holds more than stocks: 43 assets in seven classes from 2005 to 2026, plus a
