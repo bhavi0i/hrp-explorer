@@ -17,6 +17,10 @@ allocations once a portfolio holds more than stocks: 43 assets in seven classes 
   60/40, and roughly ties inverse variance while trading about four times as much.
 * Most of 2008's “outliers” look like ordinary days once returns are scaled by recent volatility.
 * Only Treasuries, the yen and the dollar reliably rose when stocks crashed, and the Treasury hedge failed in 2022.
+* **v2, turnover penalty:** an L1 no-trade band cuts HRP's turnover by 85% with the same drawdown and makes
+  results almost insensitive to costs up to 50 bp. HRP's drawdown edge over equal weight survives costs, but
+  at equal (10%) volatility it disappears: it comes from holding less risk.
+  See [`docs/HRP_Explorer_v2_Turnover_Penalty.pdf`](docs/HRP_Explorer_v2_Turnover_Penalty.pdf).
 
 ## What's here
 
@@ -44,11 +48,13 @@ To reproduce the analysis and documents:
 ```bash
 pip install -r requirements-dev.txt
 python scripts/run_all.py            # all tables and figures, about 12 minutes
+python scripts/turnover_study.py     # turnover penalty and trading costs, about 8 minutes
 python paper/significance.py         # bootstrap tests of Sharpe differences
 python -m pytest tests -q            # unit tests
 python paper/build_paper.py          # research paper (needs LibreOffice for the PDF)
 python paper/build_overview.py       # one-page overview
 python paper/build_brief.py          # one-page brief
+python paper/build_brief_v2.py       # v2 brief: turnover penalty
 python presentation/build_slides.py  # slide deck
 ```
 

@@ -482,6 +482,44 @@ Some pairs shared a cluster in 100 % of months over 20 years: GLD–SLV, TLT–I
 the "permanent" building blocks. Utilities and REITs (XLU–VNQ) shared a cluster in 98 % of months, the most stable
 cross-sector pair.
 
+### 4.7 Turnover penalty and trading costs
+
+*Question:* on the multi-asset universe, does a turnover penalty keep HRP's drawdown advantage once
+trading costs are charged? (`python scripts/turnover_study.py`; tables `50`–`53`, figure `50_turnover_penalty.png`.)
+
+*Method.* At each rebalance HRP trades from the drifted weights w₀ towards its target w* by solving
+min ½‖w − w*‖² + κ‖w − w₀‖₁ (long-only, fully invested; `hrp.backtest.penalized_weights`). The L1 penalty has
+the shape of a proportional cost, so it acts as a no-trade band. κ is chosen on 2008–2016 only, with a rule
+fixed in advance: the weakest penalty that brings HRP's turnover down to inverse variance's (0.33 a year),
+which gives **κ = 4%**. An L2 penalty (partial rebalancing, strength 9) is the robustness check. Costs run
+from 0 to 50 bp, 2017–2026 is reported as an out-of-sample period, drawdown gaps are tested with a paired
+stationary block bootstrap (2,000 resamples, 63-day blocks), and a matched-risk version scales every
+strategy to 10% ex-ante volatility.
+
+| 2008–2026, 10 bp | Excess Sharpe | Sharpe at 50 bp | Max DD | Max DD at 10% vol | Turnover / yr |
+|---|---|---|---|---|---|
+| HRP | 0.24 | 0.12 | −16.5% | −32.4% | 1.31 |
+| HRP + L1 band (κ = 4%) | 0.39 | 0.37 | −16.3% | −32.4% | 0.19 |
+| HRP + L2 partial | 0.31 | 0.29 | −16.2% | −30.3% | 0.18 |
+| Equal weight | 0.53 | 0.52 | −36.6% | −33.5% | 0.22 |
+| Inverse variance | 0.27 | 0.23 | −17.2% | −34.0% | 0.32 |
+| 60/40 | 0.57 | 0.57 | −32.6% | — | 0.11 |
+
+* **The penalty keeps the drawdown and makes costs nearly irrelevant.** Turnover falls 85% with the same
+  max drawdown. From 0 to 50 bp, plain HRP's excess Sharpe falls from 0.27 to 0.12, while the penalized
+  version only moves from 0.40 to 0.37. Out of sample (2017–2026) the ordering holds: 0.54 against 0.33,
+  with drawdowns of −15.9% and −16.5%.
+* **Against equal weight the drawdown gap survives costs:** 20 points, smaller in 98% of bootstrap resamples
+  (95% interval 0.3 to 25.1 points), at both 10 and 50 bp. Out of sample, the gap is 7 points (88% of
+  resamples, not significant).
+* **The drawdown advantage is mostly a risk-level effect.** Scaled to 10% volatility, the drawdowns are
+  −32.4% for HRP and −33.5% for EW, HRP is ahead in only 22% of resamples, and EW's Sharpe is higher (0.44
+  against 0.29). HRP's drawdowns are smaller because it holds less risk, not because it diversifies better.
+* **Caveats.** Most of the Sharpe gain appears even at 0 bp, so it comes from trading less, not from saving
+  costs. Choosing κ to maximize in-sample Sharpe leads to never rebalancing (Sharpe 0.53 in 2008–2016),
+  which is a bet on drift; that is why the turnover rule was fixed in advance. Inverse variance with the same
+  band reaches 0.50 but almost stops trading. The full-sample drawdowns rest on one crisis, 2008.
+
 ---
 
 ## 5. Discussion: what we learned
@@ -530,7 +568,8 @@ Record task accuracy, completion time and clicks, plus a 1–5 clarity rating pe
 ```bash
 pip install -r requirements.txt
 python scripts/run_all.py   # about 12 min, most of it the sensitivity grid
-python -m pytest tests -q   # 14 tests
+python scripts/turnover_study.py   # turnover penalty and costs, about 8 min
+python -m pytest tests -q   # 25 tests
 streamlit run app.py
 ```
 

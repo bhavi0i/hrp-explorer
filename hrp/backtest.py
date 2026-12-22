@@ -29,6 +29,49 @@ class BacktestResult:
     leverage: pd.Series = field(default_factory=pd.Series)  # exposure at each rebalance
 
 
+def penalized_weights(target: pd.Series, current: pd.Series, kind: str | None = None,
+                      strength: float = 0.0) -> pd.Series:
+    """Move from the current (drifted) weights towards the target, paying a turnover penalty.
+
+    Long-only, fully invested. Solves  min_w  1/2 ||w - target||^2 + penalty(w - current)
+    subject to sum(w) = 1, w >= 0:
+
+    * ``kind="l1"``: penalty = strength * ||w - current||_1. The penalty has the same shape as
+      proportional trading costs, so small deviations are left alone (a no-trade band of width
+      ``strength`` around each weight) and larger ones are traded back only to the band edge.
+      Closed form: soft-thresholding with a budget multiplier found by bisection.
+    * ``kind="l2"``: penalty = strength/2 * ||w - current||^2. Closed form: trade the fraction
+      1 / (1 + strength) of the way from current to target (partial rebalancing).
+    * ``None`` or ``strength == 0``: trade fully to the target.
+    """
+    names = target.index.union(current.index)
+    t = target.reindex(names, fill_value=0.0).astype(float)
+    if current.empty or not kind or strength <= 0:
+        return t
+    c = current.reindex(names, fill_value=0.0).astype(float)
+    if kind == "l2":
+        w = c + (t - c) / (1.0 + strength)
+        return w / w.sum()
+    if kind != "l1":
+        raise ValueError(f"unknown penalty kind {kind!r}")
+    d = (t - c).values
+
+    def solve(nu):
+        x = d + nu
+        step = np.sign(x) * np.maximum(np.abs(x) - strength, 0.0)
+        return np.maximum(c.values + step, 0.0)
+
+    lo, hi = -1.0 - strength, 1.0 + strength      # sum(solve(nu)) is nondecreasing in nu
+    for _ in range(100):
+        mid = 0.5 * (lo + hi)
+        if solve(mid).sum() < 1.0:
+            lo = mid
+        else:
+            hi = mid
+    w = solve(hi)
+    return pd.Series(w / w.sum(), index=names)
+
+
 def rebalance_dates(index: pd.DatetimeIndex, freq: str) -> pd.DatetimeIndex:
     """Last available trading day of each period."""
     s = pd.Series(index, index=index)
@@ -40,7 +83,8 @@ def run(returns: pd.DataFrame, allocator, name: str = "", lookback: int = 252,
         start: str | None = None, end: str | None = None,
         min_assets: int = 2, track_clusters: int = 0, linkage_method: str = "single",
         target_vol: float | None = None, max_leverage: float = 3.0,
-        cash: pd.Series | None = None) -> BacktestResult:
+        cash: pd.Series | None = None, penalty: str | None = None,
+        penalty_strength: float = 0.0) -> BacktestResult:
     """Walk-forward backtest of one allocator on one universe.
 
     Parameters
@@ -55,6 +99,9 @@ def run(returns: pd.DataFrame, allocator, name: str = "", lookback: int = 252,
         capped at ``max_leverage``. Borrowed money pays the ``cash`` return
         (we use SHY as a cash proxy). This lets strategies with very different
         natural risk levels be compared like-for-like without look-ahead.
+    penalty, penalty_strength : turnover penalty applied when moving from the
+        drifted weights to the allocator's target (see ``penalized_weights``).
+        The stored weights are the ones actually held after trading.
     """
     rets = returns.loc[start:end] if (start or end) else returns
     full = returns  # for lookback windows that reach before `start`
@@ -78,6 +125,9 @@ def run(returns: pd.DataFrame, allocator, name: str = "", lookback: int = 252,
             w = allocator(cov, corr)
         if track_clusters:
             cl_hist[d] = pf.cluster_labels(corr, track_clusters, linkage_method)
+        if penalty and not w_drift.empty:
+            w = penalized_weights(w, w_drift, penalty, penalty_strength)
+            w = w[w > 0]
 
         lev = 1.0
         if target_vol:
@@ -94,7 +144,8 @@ def run(returns: pd.DataFrame, allocator, name: str = "", lookback: int = 252,
 
         # holding period (d, next_d]
         nxt = dates[i + 1] if i + 1 < len(dates) else rets.index[-1]
-        hold = rets.loc[(rets.index > d) & (rets.index <= nxt), w.index].fillna(0.0)
+        hold = rets.loc[(rets.index > d) & (rets.index <= nxt), w.index.intersection(rets.columns)]
+        hold = hold.reindex(columns=w.index).fillna(0.0)
         if hold.empty:
             continue
         growth = (1 + hold).cumprod()

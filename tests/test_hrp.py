@@ -53,7 +53,7 @@ def test_hrp_clusters_correlated_blocks():
     assert labels["A1"] != labels["B1"] != labels["C"]
 
 
-def test_hrp_reproduces_stage1_pilot_order_of_magnitude():
+def test_hrp_reproduces_pilot_order_of_magnitude():
     # Uncorrelated assets: HRP should be close to inverse variance.
     rng = np.random.default_rng(1)
     r = pd.DataFrame(rng.normal(0, [0.01, 0.02, 0.03, 0.04], (5000, 4)), columns=list("wxyz"))
@@ -112,3 +112,66 @@ def test_adjusted_rand():
     assert bt.adjusted_rand(a, a) == pytest.approx(1.0)
     b = pd.Series([5, 5, 7, 7, 9], index=list("abcde"))  # relabelled
     assert bt.adjusted_rand(a, b) == pytest.approx(1.0)
+
+
+# --------------------------------------------------------------------------
+# Turnover penalty
+# --------------------------------------------------------------------------
+TARGET = pd.Series([0.5, 0.3, 0.2], index=["a", "b", "c"])
+CURRENT = pd.Series([0.4, 0.35, 0.25], index=["a", "b", "c"])
+
+
+def _turnover(w, c):
+    names = w.index.union(c.index)
+    return 0.5 * (w.reindex(names, fill_value=0) - c.reindex(names, fill_value=0)).abs().sum()
+
+
+@pytest.mark.parametrize("kind,strength", [("l1", 0.0), ("l1", 0.01), ("l1", 0.05), ("l1", 1.0),
+                                           ("l2", 0.5), ("l2", 4.0)])
+def test_penalized_weights_feasible(kind, strength):
+    w = bt.penalized_weights(TARGET, CURRENT, kind, strength)
+    assert w.sum() == pytest.approx(1.0)
+    assert (w >= -1e-12).all()
+
+
+def test_penalty_zero_trades_to_target_and_large_l1_freezes():
+    assert bt.penalized_weights(TARGET, CURRENT, "l1", 0.0).equals(TARGET.astype(float))
+    frozen = bt.penalized_weights(TARGET, CURRENT, "l1", 1.0)
+    assert np.allclose(frozen.values, CURRENT.values)
+
+
+def test_penalty_turnover_falls_as_strength_rises():
+    for kind, grid in [("l1", [0.0, 0.01, 0.02, 0.05]), ("l2", [0.0, 0.5, 2.0, 8.0])]:
+        t = [_turnover(bt.penalized_weights(TARGET, CURRENT, kind, s), CURRENT) for s in grid]
+        assert all(a >= b - 1e-12 for a, b in zip(t, t[1:])), (kind, t)
+        assert t[-1] < t[0]
+
+
+def test_l2_penalty_is_partial_rebalance():
+    w = bt.penalized_weights(TARGET, CURRENT, "l2", 1.0)     # half way
+    assert np.allclose(w.values, (0.5 * (TARGET + CURRENT)).values)
+
+
+def test_penalty_handles_assets_leaving_and_entering():
+    cur = pd.Series([0.6, 0.4], index=["a", "old"])
+    tgt = pd.Series([0.5, 0.5], index=["a", "new"])
+    w = bt.penalized_weights(tgt, cur, "l1", 0.01)
+    assert set(w.index) == {"a", "new", "old"}
+    assert w.sum() == pytest.approx(1.0)
+    assert w["new"] > 0
+
+
+def test_backtest_penalty_cuts_turnover_and_keeps_no_lookahead():
+    R = make_returns(900)
+    base = bt.run(R, pf.hrp_weights, "HRP", lookback=126, freq="M", cost_bps=10)
+    pen = bt.run(R, pf.hrp_weights, "HRP", lookback=126, freq="M", cost_bps=10,
+                 penalty="l1", penalty_strength=0.02)
+    assert pen.turnover.iloc[1:].mean() < base.turnover.iloc[1:].mean()
+    assert pen.returns.index.equals(base.returns.index)
+    # Changing returns after a date must not change penalized returns before it.
+    R2 = R.copy()
+    R2.iloc[700:] *= -3
+    pen2 = bt.run(R2, pf.hrp_weights, "HRP", lookback=126, freq="M", cost_bps=10,
+                  penalty="l1", penalty_strength=0.02)
+    cut = R.index[699]
+    pd.testing.assert_series_equal(pen.returns.loc[:cut], pen2.returns.loc[:cut])

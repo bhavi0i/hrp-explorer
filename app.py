@@ -27,7 +27,8 @@ def load(refresh: bool = False):
 
 
 @st.cache_data(show_spinner="Comparing strategies using historical data…")
-def backtests(tickers: tuple, start, end, lookback, freq, cost, linkage, cov_method, target_vol):
+def backtests(tickers: tuple, start, end, lookback, freq, cost, linkage, cov_method, target_vol,
+              band=0.0):
     _, R, _ = load()
     sub = R[list(tickers)]
     out = []
@@ -35,7 +36,8 @@ def backtests(tickers: tuple, start, end, lookback, freq, cost, linkage, cov_met
         out.append(bt.run(sub, f, name, lookback=lookback, freq=freq, cost_bps=cost,
                           start=str(start), end=str(end), linkage_method=linkage,
                           cov_method=cov_method, target_vol=target_vol, cash=R[CASH],
-                          track_clusters=0))
+                          track_clusters=0, penalty="l1" if band else None,
+                          penalty_strength=band))
     out.append(bt.static_mix(R, {"SPY": 0.6, "IEF": 0.4}, "60/40", start=str(start), end=str(end)))
     out.append(bt.static_mix(R, {"SPY": 1.0}, "SPY", start=str(start), end=str(end)))
     if any(r.returns.empty for r in out):
@@ -113,6 +115,12 @@ with st.container(border=True):
                               help="10 basis points equals 0.10% of the amount traded.")
         tv = c.checkbox("Aim for 10% annual volatility",
                         help="Adjusts exposure for the four model strategies. Borrowing can increase exposure.")
+        band = c.select_slider(
+            "No-trade band (turnover penalty)", [0.0, 0.01, 0.02, 0.04, 0.08], value=0.0,
+            format_func=lambda x: "Off" if x == 0 else f"{x:.0%}",
+            help="Penalizes trading in proportion to its size, like a trading cost. Small drifts from the "
+                 "target mix are left alone, and larger ones are traded back only to the band's edge. "
+                 "4% is the setting that brings HRP's trading down to inverse variance's level.")
 
 if len(tickers) < 3:
     st.warning("Choose at least three investments to compare strategies.")
@@ -121,7 +129,8 @@ if d0 >= d1:
     st.warning("Choose an end date after the start date.")
     st.stop()
 
-results = backtests(tuple(tickers), d0, d1, lookback, freq, cost, linkage, cov_method, 0.10 if tv else None)
+results = backtests(tuple(tickers), d0, d1, lookback, freq, cost, linkage, cov_method, 0.10 if tv else None,
+                    band)
 if not results or len(results[0].returns) < 2:
     st.warning("There is too little shared data for these settings. Try later dates, a longer period, "
                "or investments with more history.")
@@ -196,6 +205,7 @@ with tab_report:
         "of the amount traded. The stock market and 60/40 benchmarks use the original cost-free settings. "
         + ("The model strategies aim for 10% annual swings by adjusting how much they invest. "
            if tv else "The model strategies used their standard exposure. ")
+        + (f"Trades were limited by a {band:.0%} no-trade band (an L1 turnover penalty). " if band else "")
         + "Some investments may enter the simulation later once enough prices are available."
     )
     show_report(results, STRATEGY_NAMES, PRESET_NAMES[preset], report_context)
